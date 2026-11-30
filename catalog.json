@@ -1,0 +1,22 @@
+{
+  "title": "Zenithda · 页面目录",
+  "updated": "2026-11-29",
+  "categories": [
+    {
+      "id": "investigation",
+      "name": "investigation",
+      "description": "调研、比较与研究记录",
+      "items": [
+        {
+          "id": "fold",
+          "title": "小米18 Fold 与华为 Pura X Max",
+          "description": "硬件参数、日常使用取舍与选购参考，附200篇小红书图文帖的逐条调研记录。",
+          "url": "https://zenithda.github.io/fold/",
+          "date": "2026-11-29",
+          "tags": ["折叠屏", "手机对比", "小红书调研"],
+          "sample_count": 200
+        }
+      ]
+    }
+  ]
+}
