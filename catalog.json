@@ -13,8 +13,36 @@
           "description": "硬件参数、日常使用取舍与选购参考，附200篇小红书图文帖的逐条调研记录。",
           "url": "https://zenithda.github.io/fold/",
           "date": "2026-11-29",
-          "tags": ["折叠屏", "手机对比", "小红书调研"],
+          "tags": [
+            "折叠屏",
+            "手机对比",
+            "小红书调研"
+          ],
           "sample_count": 200
+        },
+        {
+          "id": "monitor",
+          "title": "护眼办公显示器比较",
+          "description": "戴尔、飞利浦与联想的竖屏能力、屏幕技术、科研依据与价格线索。",
+          "url": "https://zenithda.github.io/investigation/monitor/",
+          "date": "2026-11-29",
+          "tags": [
+            "显示器",
+            "办公",
+            "科研依据"
+          ]
+        },
+        {
+          "id": "formula",
+          "title": "一岁以上三段奶粉比较",
+          "description": "按具体版本比较营养标示、配方特点与安全信息，附官方资料来源。",
+          "url": "https://zenithda.github.io/investigation/formula/",
+          "date": "2026-11-29",
+          "tags": [
+            "奶粉",
+            "营养",
+            "产品比较"
+          ]
         }
       ]
     }
