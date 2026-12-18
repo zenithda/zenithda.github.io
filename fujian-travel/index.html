@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="比较福建 14 个目的地的特色、景点、美食和铁路接驳，附 147 篇小红书原帖。">
+<title>福建高铁旅行指南</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f7f4eb;
+  --surface: #fffdf7;
+  --ink: #1b2925;
+  --muted: #555e54;
+  --dark: #143631;
+  --accent: #14564e;
+  --rule: #d5dacb;
+  --soft: #edf0e4;
+  --width: 1160px;
+  --serif: "Songti SC", "Noto Serif CJK SC", "STSong", serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+a { color: var(--accent); text-underline-offset: .19em; }
+a:hover { color: #8b3a24; }
+:focus-visible { outline: 3px solid #a44e2c; outline-offset: 4px; }
+.wrap { width: min(var(--width), calc(100% - 64px)); margin-inline: auto; }
+.mast { background: var(--dark); color: #f8f8eb; }
+.mast-inner { padding-block: 22px 47px; }
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  border-bottom: 1px solid #4a6558;
+  padding-bottom: 17px;
+}
+.nav a { color: #f0f3e6; text-decoration: none; }
+.nav a:hover { text-decoration: underline; color: #fff; }
+.nav strong { font-size: 16px; }
+.nav-links { display: flex; flex-wrap: wrap; gap: 10px 21px; font-size: 14px; }
+.hero { max-width: 900px; padding-top: 40px; }
+h1, h2, h3, p { margin: 0; }
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(46px, 7.4vw, 90px);
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -.055em;
+}
+.intro { color: #d6e1d4; font-size: clamp(16px, 2vw, 22px); margin-top: 19px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.hero-actions a {
+  display: inline-block;
+  padding: 8px 15px;
+  border: 1px solid #89a48f;
+  border-radius: 6px;
+  color: #f8f8eb;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+.hero-actions a:first-child { background: #f4efd9; color: #15382e; border-color: #f4efd9; }
+.hero-actions a:hover { text-decoration: underline; }
+main { padding-bottom: 64px; }
+section, tr[id] { scroll-margin-top: 22px; }
+section { margin-top: 50px; }
+h2 { font-family: var(--serif); font-size: clamp(29px, 4vw, 43px); line-height: 1.2; }
+.section-intro { color: var(--muted); margin-top: 10px; margin-bottom: 20px; font-size: 15px; }
+.shortlist {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 22px;
+}
+.shortlist > div { padding: 17px 20px; }
+.shortlist > div + div { border-left: 1px solid var(--rule); }
+.shortlist strong { display: block; margin-bottom: 5px; }
+.shortlist p { font-size: 14px; color: var(--muted); }
+.table-wrap { border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); overflow: hidden; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 13px 15px; }
+thead th { background: var(--soft); color: var(--dark); font-weight: 740; }
+tbody tr + tr { border-top: 1px solid var(--rule); }
+tbody tr:nth-child(even) { background: #f9f8ef; }
+tbody tr:target { background: #f1ecd7; }
+tbody th { color: var(--dark); font-size: 15px; }
+.place { display: block; }
+.days { display: block; color: var(--muted); margin-top: 3px; font-size: 13px; font-weight: 500; }
+.destination-table col:nth-child(1) { width: 13%; }
+.destination-table col:nth-child(2) { width: 19%; }
+.destination-table col:nth-child(3) { width: 35%; }
+.destination-table col:nth-child(4) { width: 19%; }
+.destination-table col:nth-child(5) { width: 14%; }
+.rail-table col:nth-child(1) { width: 16%; }
+.rail-table col:nth-child(2) { width: 22%; }
+.link-stack a { display: block; }
+.link-stack a + a { margin-top: 4px; }
+.link-inline { display: flex; flex-wrap: wrap; gap: 4px 13px; margin-top: 4px; font-size: 13px; }
+.rail-tip { margin-top: 16px; padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--soft); font-size: 14px; }
+.route-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+.route { border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); padding: 18px 20px; }
+.route h3 { font-size: 21px; line-height: 1.35; margin: 5px 0 9px; color: var(--dark); }
+.route-type { color: var(--accent); font-weight: 720; font-size: 13px; }
+.route p:not(.route-type) { font-size: 14px; }
+.route-path { margin-top: 12px; border-top: 1px solid var(--rule); padding-top: 9px; font-weight: 650; }
+.route-path a { font-weight: 500; margin-inline-start: 9px; }
+.notes-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 14px; margin: 12px 0; }
+.notes-controls label { display: block; font-size: 14px; font-weight: 680; }
+.notes-controls input {
+  display: block;
+  width: min(350px, 80vw);
+  margin-top: 4px;
+  padding: 8px 11px;
+  border: 1px solid #8b9b87;
+  border-radius: 5px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+}
+.notes-controls output { font-size: 14px; color: var(--muted); padding-bottom: 7px; }
+.note-groups { border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.note-group + .note-group { border-top: 1px solid var(--rule); }
+.note-group summary { cursor: pointer; padding: 12px 17px; color: var(--dark); font-weight: 720; }
+.note-group summary span + span { margin-inline-start: 9px; color: var(--muted); font-size: 13px; font-weight: 500; }
+.note-group[open] summary { background: var(--soft); }
+.note-group ol { margin: 0; padding: 2px 19px 9px 44px; }
+.note-group li { padding-block: 8px; }
+.note-group li + li { border-top: 1px solid var(--rule); }
+.note-group small { color: var(--muted); font-size: 12px; }
+.foot { border-top: 1px solid var(--rule); padding-block: 16px; color: var(--muted); font-size: 13px; }
+@media (max-width: 810px) {
+  .wrap { width: calc(100% - 40px); }
+  .mast-inner { padding-block: 16px 34px; }
+  .hero { padding-top: 31px; }
+  section { margin-top: 39px; }
+  .destination-table colgroup, .rail-table colgroup { display: none; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  tbody, tbody tr { display: block; }
+  tbody tr { padding: 11px 14px; }
+  tbody td { display: grid; grid-template-columns: minmax(64px, 80px) minmax(0, 1fr); align-items: start; gap: 6px 10px; padding: 5px 0; }
+  tbody td::before { content: attr(data-label); color: var(--muted); font-size: 13px; font-weight: 700; }
+  .rail-table td:last-child > div { grid-column: 2; }
+  tbody th { display: block; padding: 1px 0 6px; font-size: 17px; }
+  .place, .days { display: inline; }
+  .days { margin-inline-start: 10px; }
+}
+@media (max-width: 530px) {
+  .wrap { width: calc(100% - 32px); }
+  .nav { display: block; }
+  .nav-links { margin-top: 9px; gap: 4px 15px; }
+  .shortlist, .route-grid { grid-template-columns: 1fr; }
+  .shortlist > div + div { border-left: 0; border-top: 1px solid var(--rule); }
+  .shortlist > div, .route { padding: 13px 14px; }
+  tbody td { grid-template-columns: 72px minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  :root { --paper: #fff; --surface: #fff; }
+  .mast { background: white; color: black; }
+  .nav, .hero-actions, .notes-controls { display: none; }
+  .mast-inner, .hero { padding: 0; }
+  h1 { font-size: 34px; }
+  .intro { color: black; }
+  section { margin-top: 24px; }
+  .wrap { width: 100%; }
+  .route, tr { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<header class="mast" id="top">
+  <div class="wrap mast-inner">
+    <nav class="nav" aria-label="页内导航">
+      <strong><a href="#top">福建旅行</a></strong>
+      <div class="nav-links">
+        <a href="#destinations">目的地</a><a href="#rail">高铁接驳</a>
+        <a href="#routes">组合路线</a><a href="#notes">小红书笔记</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>福建高铁旅行指南</h1>
+      <p class="intro">14 个目的地的特色、景点和好吃的，附高铁接驳与 147 篇小红书笔记。</p>
+      <div class="hero-actions">
+        <a href="#destinations">比较目的地</a><a href="#rail">查车站和接驳</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="destinations" aria-labelledby="destinations-heading">
+    <h2 id="destinations-heading">先选去哪儿</h2>
+    <div class="shortlist">
+      <div><strong>看重吃</strong><p><a href="#zhangzhou">漳州古城</a>、<a href="#fuzhou">福州</a>、<a href="#changting">长汀</a>。</p></div>
+      <div><strong>想看山水和古建筑</strong><p><a href="#wuyishan">武夷山</a>、<a href="#taining">泰宁</a>、<a href="#nanjing">南靖土楼</a>。</p></div>
+      <div><strong>想看海</strong><p><a href="#dongshan">东山岛</a>住渔镇，<a href="#pingtan">平潭</a>看风车，<a href="#xiapu">霞浦</a>拍滩涂，<a href="#meizhou">湄洲岛</a>逛祖庙。</p></div>
+    </div>
+    <p class="section-intro">天数按抵达当地后的游玩时间估算。本篇范围排除泉州和厦门。</p>
+    <div class="table-wrap">
+      <table class="destination-table" aria-label="福建目的地、玩法与美食">
+        <colgroup><col><col><col><col><col></colgroup>
+        <thead><tr><th scope="col">目的地</th><th scope="col">特色</th><th scope="col">好玩的</th><th scope="col">好吃的</th><th scope="col">小红书笔记</th></tr></thead>
+        <tbody><tr id="fuzhou">
+      <th scope="row"><span class="place">福州市区</span><span class="days">2 天</span></th>
+      <td data-label="特色">古厝、洋楼和闽江夜景。周末逛吃，地铁衔接方便。</td><td data-label="好玩的">三坊七巷钻小巷，烟台山看老洋楼，上下杭逛夜景。多半天可去西湖博物院一带或鼓山。</td>
+      <td data-label="好吃的">肉燕、鱼丸、捞化、锅边糊、芋泥</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6b1665b7000000001203b12b?xsec_token=ABPArTLeYTeOYH3Sj6SGVJVD6XllQ22-MWIF649buXctc=&amp;xsec_source=pc_feed">周末逛吃地图</a></div></td>
+    </tr>
+<tr id="zhangzhou">
+      <th scope="row"><span class="place">漳州古城</span><span class="days">半天–1 天</span></th>
+      <td data-label="特色">闽南骑楼和街巷小吃，适合一路步行逛吃。</td><td data-label="好玩的">文庙、石牌坊、台湾路和青年路。对布袋木偶戏有兴趣，可以按演出场次排时间。</td>
+      <td data-label="好吃的">四果汤、豆花粉丝、漳州卤面、手抓面、麻糍</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6b100fc7000000002900d06c?xsec_token=AB_4mjHhZIz_G8bNg5SD-HT_3PUTu6S--Ofux5ph5vijs=&amp;xsec_source=pc_feed">古城边走边吃</a></div></td>
+    </tr>
+<tr id="dongshan">
+      <th scope="row"><span class="place">东山岛</span><span class="days">2 天</span></th>
+      <td data-label="特色">渔镇、海堤和沙滩。想住海边、下楼就能散步，可以选铜陵镇。</td><td data-label="好玩的">南门湾连着顶街和文公祠，第二天去苏峰山或金銮湾。南屿双面海按景区开放和当日潮汐安排。</td>
+      <td data-label="好吃的">东山小管、烧腱灵、肖米、蚵仔煎</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6adb23ed000000003103529c?xsec_token=AB_7iexpBZBX8B_2bI685FFHvdmGFZ_lwn8dsI-TNCOYQ=&amp;xsec_source=pc_feed">东山岛两日游</a><a href="https://www.xiaohongshu.com/explore/6a2a2b79000000002101bb8c?xsec_token=AB8ymj2vfD0pKil9Ln93BTxFm0qhr31Okf5JjofO1KCpw=&amp;xsec_source=pc_feed">路线和当地小吃</a></div></td>
+    </tr>
+<tr id="pingtan">
+      <th scope="row"><span class="place">平潭</span><span class="days">2 天</span></th>
+      <td data-label="特色">风车海岸、石头厝和环岛公路。适合看沿途风景和拍照。</td><td data-label="好玩的">北港村、长江澳、北部生态廊道，另留半天给坛南湾。冬天海边风大，蓝眼泪通常 4–6 月机会更多，实际观赏看当天条件。</td>
+      <td data-label="好吃的">时来运转（咸馅薯粉团）、八珍炒糕、海蛎煎</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6ab7b562000000001b01fc12?xsec_token=ABu3raVlVtJRHSwXFlN0Pq3K0pIWEWNrZ5uw3UzSTPrGg=&amp;xsec_source=pc_feed">南北线与吃食</a><a href="https://www.xiaohongshu.com/explore/6b23c43a000000001100fea6?xsec_token=ABQQCVwvQcZjhCZZDDHQC_TAWHD-mbxLTIUkHlJ2VNWOU=&amp;xsec_source=pc_feed">冬天看海实况</a></div></td>
+    </tr>
+<tr id="xiapu">
+      <th scope="row"><span class="place">霞浦</span><span class="days">2–3 天</span></th>
+      <td data-label="特色">滩涂光影、海上日出日落。适合愿意按天气和朝暮排时间的人。</td><td data-label="好玩的">在东壁看日落，到花竹或北岐看日出，沿东海一号看礁岸。四礵列岛看海崖草甸，可另留一天查船班和海况。</td>
+      <td data-label="好吃的">米饺、辣沙螺、白灼笔架、葱油碎螺</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6a69851a000000000f02bb6b?xsec_token=ABtY3o2BrwdsveRm6Di8aNeAkSc86_0JUHinLAfhr_OMk=&amp;xsec_source=pc_feed">两日陆路行程</a><a href="https://www.xiaohongshu.com/explore/69e7447c000000001a02c7e6?xsec_token=ABYDV6uRvv23RtNA_vpLgA7SFAMBJRktzb-XpQjKnO8iI=&amp;xsec_source=pc_feed">四礵列岛游记</a></div></td>
+    </tr>
+<tr id="meizhou">
+      <th scope="row"><span class="place">湄洲岛</span><span class="days">1–2 天</span></th>
+      <td data-label="特色">妈祖文化、海蚀岩和沙滩。适合想把地方民俗和海边散步放在一起的人。</td><td data-label="好玩的">逛妈祖祖庙、莲池沙滩，到鹅尾神石园看飞戟洞。想看日落，可以考虑在岛上住一晚。</td>
+      <td data-label="好吃的">妈祖面、紫菜饺、海蛎饼、海鲜卤面</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6a92c88a000000001e016e46?xsec_token=ABk7Ttw0kPu-3di4stAbfHQtJn9Uk81vcO7dQM_SeY2h8=&amp;xsec_source=pc_feed">湄洲岛一日逛吃</a></div></td>
+    </tr>
+<tr id="wuyishan">
+      <th scope="row"><span class="place">武夷山</span><span class="days">2–3 天</span></th>
+      <td data-label="特色">丹霞、溪流和茶山，步行强度可以自行取舍。</td><td data-label="好玩的">坐九曲溪竹筏，走大红袍至水帘洞的岩骨花香步道。想登高加天游峰，想轻松逛武夷宫和宋街。竹筏提前查预约与当天运行。</td>
+      <td data-label="好吃的">岚谷熏鹅、紫溪粉、莲子炖蛋、武夷岩茶</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6ab3597a00000000120361e1?xsec_token=ABa5lSW1Mt5Jb3cexd8VY0CHznNnpOE1ZSkGbmIfYgOnU=&amp;xsec_source=pc_feed">竹筏、山景与吃食</a><a href="https://www.xiaohongshu.com/explore/6ac8bc57000000001803a924?xsec_token=ABYG912TzbbgKHNVMjgYPysUoHx3uEZYprpQVBUqHDWK4=&amp;xsec_source=pc_feed">少爬山两日游</a></div></td>
+    </tr>
+<tr id="taining">
+      <th scope="row"><span class="place">泰宁</span><span class="days">2 天</span></th>
+      <td data-label="特色">水上丹霞、崖壁古寺和小县城。适合坐船看山、晚上逛古城。</td><td data-label="好玩的">大金湖乘船看甘露岩寺，晚上逛古城和尚书第。次日在寨下大峡谷、九龙潭或上清溪里选一个。</td>
+      <td data-label="好吃的">游浆豆腐、碧玉卷、大金湖鱼头、暖菇包</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/69d86d6e000000001a02e1f0?xsec_token=ABeueWOSZ3kuRaJi_1Vub3rcxIAss8oo-NrI1xhMp06Ac=&amp;xsec_source=pc_feed">山水和特色吃食</a><a href="https://www.xiaohongshu.com/explore/6a8c64a1000000003300cfe2?xsec_token=ABn_ew8NtExROTa0YJXJNHAkd8Pawke6eQLTcfVtiP_XY=&amp;xsec_source=pc_feed">景区转场体验</a></div></td>
+    </tr>
+<tr id="taimushan">
+      <th scope="row"><span class="place">福鼎·太姥山</span><span class="days">1–2 天</span></th>
+      <td data-label="特色">花岗岩峰林、窄岩缝和洞穴，适合喜欢有趣味的徒步。</td><td data-label="好玩的">从夫妻峰走一线天和岩洞，按体力选短线或大环线。想吃小吃，再留半天去福鼎市区。</td>
+      <td data-label="好吃的">福鼎肉片、小笼珍珠包、挂霜芋、福鼎白茶</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/697cbd4b000000001a02c539?xsec_token=ABwbo-PfrMynhf0usNBycbbHmLw7frUxO79XkM3Z9lNck=&amp;xsec_source=pc_feed">太姥山与福鼎市区</a><a href="https://www.xiaohongshu.com/explore/6ae44fd100000000260242e4?xsec_token=ABusJGKhUQ5xk3ADicRgrMAHZrIKOGLDyjpfqQYoatF3k=&amp;xsec_source=pc_feed">景区长短路线</a></div></td>
+    </tr>
+<tr id="guanzhaishan">
+      <th scope="row"><span class="place">连城·冠豸山</span><span class="days">1–2 天</span></th>
+      <td data-label="特色">丹霞崖壁和湖面，适合一天里兼顾登山、乘船和缆车。</td><td data-label="好玩的">冠豸山主景区和石门湖游船优先。长线可加竹安寨、九龙湖，县城可逛四角井。</td>
+      <td data-label="好吃的">连城白鸭汤、涮九门头、芋子包</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6aa7b9340000000011037976?xsec_token=ABaePqmIx9tNnhT-zHKu6XE5o3ySYQpYovMA2ZGMpXqyo=&amp;xsec_source=pc_feed">山湖行程与县城吃喝</a><a href="https://www.xiaohongshu.com/explore/6afb2d0e000000002a02dd4c?xsec_token=AB9qy39pllQmnWRs5Nu79QbRs-_b7qgqn-SWQ_0P8W5CA=&amp;xsec_source=pc_feed">带长辈短线</a></div></td>
+    </tr>
+<tr id="pingnan">
+      <th scope="row"><span class="place">宁德·屏南</span><span class="days">2 天</span></th>
+      <td data-label="特色">山中古村、峡谷和溪水，适合留宿一晚慢慢逛。</td><td data-label="好玩的">龙潭、四坪看古厝，鸳鸯溪走峡谷，夏天可把白水洋玩水排进去。</td>
+      <td data-label="好吃的">米烧兔、鸳鸯面、酒糟排骨</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6ae814310000000026024b4a?xsec_token=AB1zDWk9zoIyFV0roCWp3qdE3prapazwkumROPBDxysBA=&amp;xsec_source=pc_feed">屏南古村对比</a><a href="https://www.xiaohongshu.com/explore/6a66e555000000001f01c046?xsec_token=ABYqthTBX7HeCeAD8vRJ0alt4CyK_BpVa8uuzzrzdj3sE=&amp;xsec_source=pc_feed">白水洋与鸳鸯溪</a></div></td>
+    </tr>
+<tr id="nanjing">
+      <th scope="row"><span class="place">南靖土楼</span><span class="days">1 天</span></th>
+      <td data-label="特色">从山坡看土楼群的整体布局，还可以沿溪逛古村。</td><td data-label="好玩的">田螺坑上观景台看“四菜一汤”，顺路看裕昌楼、塔下村。想看溪水、古榕和水车，可选云水谣。</td>
+      <td data-label="好吃的">土楼盐鸡、酿豆腐、笋干、土楼糍粑</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/6b136bc8000000001003cb2b?xsec_token=ABf-NfJwj8R6od0NLq3BfsVKTxhDUMqc1lNACnemTV7Yk=&amp;xsec_source=pc_feed">田螺坑或云水谣怎么选</a><a href="https://www.xiaohongshu.com/explore/6b0ba8610000000024031cb2?xsec_token=ABgkw6OWhkEUipEhglUzlRP3ogqKYb-4mhwb8uwjdOWzg=&amp;xsec_source=pc_feed">田螺坑和吃食</a></div></td>
+    </tr>
+<tr id="yongding">
+      <th scope="row"><span class="place">永定土楼</span><span class="days">1–2 天</span></th>
+      <td data-label="特色">大圆楼的内部结构和客家聚居建筑，适合对建筑细节感兴趣的人。</td><td data-label="好玩的">高北看承启楼的环套结构，洪坑看振成楼。想在村里慢慢走，可以另选初溪。</td>
+      <td data-label="好吃的">下洋牛肉丸、老鼠粄（米制短粉）</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/69dca687000000002102f583?xsec_token=ABoJYmuMfFTpCPKn4qHxnA_KIXXM9tBuoN2sB3X4HFDKU=&amp;xsec_source=pc_feed">承启楼、洪坑和下洋</a><a href="https://www.xiaohongshu.com/explore/69eaabbd000000002003a5f3?xsec_token=ABdiGKN0qpq4wza_93mMBj9vXOAM6pNaKb31-GBYAlAWM=&amp;xsec_source=pc_feed">高北、洪坑差别</a></div></td>
+    </tr>
+<tr id="changting">
+      <th scope="row"><span class="place">龙岩·长汀</span><span class="days">1–2 天</span></th>
+      <td data-label="特色">汀江、客家老街和城墙夜景，适合住一晚慢逛。</td><td data-label="好玩的">三元阁、店头街、济川门连着走，晚上逛汀江边。想看客家木作可去八喜楼。样本对部分收费演出和游船的评价有分歧。</td>
+      <td data-label="好吃的">白斩河田鸡、泡猪腰、簸箕粄、芋子饺</td><td data-label="小红书笔记"><div class="link-stack"><a href="https://www.xiaohongshu.com/explore/697b5583000000002202071a?xsec_token=ABorcpb_QwLOUq4RShRLdXP5LGNYBBDQFsjI_mgraASvg=&amp;xsec_source=pc_feed">古城和客家小吃</a><a href="https://www.xiaohongshu.com/explore/6ac4ae3d000000001800768a?xsec_token=ABujOrBkooxFoy_cE5d2-U_kIrfouZRrZ_YipPvmlQy54=&amp;xsec_source=pc_feed">游船和演出体验</a></div></td>
+    </tr></tbody>
+      </table>
+    </div>
+  </section>
+  <section id="rail" aria-labelledby="rail-heading">
+    <h2 id="rail-heading">高铁到哪站，下车怎么走</h2>
+    <p class="section-intro">福州、平潭、武夷山、漳州古城和长汀的公共交通接驳比较容易。东山岛从云霄转车，湄洲岛从莆田转公交和轮渡。</p>
+    <div class="table-wrap">
+      <table class="rail-table" aria-label="铁路车站与景区接驳">
+        <colgroup><col><col><col></colgroup>
+        <thead><tr><th scope="col">目的地</th><th scope="col">12306 到达站</th><th scope="col">从车站到景点</th></tr></thead>
+        <tbody><tr><th scope="row">福州市区</th>
+      <td data-label="到达站"><strong>福州 / 福州南</strong></td>
+      <td data-label="从车站到景点">两站均接地铁 1 号线，逛三坊七巷可在东街口下。老城住宿可先查福州站。 <div class="link-inline"><a href="https://news.fznews.com.cn/fzyw/20260210/jLY3JF926P.shtml">福州交通指南</a></div></td></tr>
+<tr><th scope="row">漳州古城</th>
+      <td data-label="到达站"><strong>漳州</strong></td>
+      <td data-label="从车站到景点">出站换公交或打车。周末可查 L1 文旅专线到古城西、古城南，平日可查 11 路。 <div class="link-inline"><a href="https://zzpd.fjsen.com/2026-08/10/content_32233240.htm">漳州公交线路</a><a href="https://www.sohu.com/a/898564055_121106994">古城乘车指南</a></div></td></tr>
+<tr><th scope="row">东山岛</th>
+      <td data-label="到达站"><strong>云霄</strong></td>
+      <td data-label="从车站到景点">出站乘东山 15 路或打车上岛，景区给出的接驳车程约 40 分钟。 <div class="link-inline"><a href="https://www.dongshandao.com/raiders/show_26.html">东山岛景区交通</a></div></td></tr>
+<tr><th scope="row">平潭</th>
+      <td data-label="到达站"><strong>平潭</strong></td>
+      <td data-label="从车站到景点">动车到站即在岛上，出站换公交、网约公交或打车。海岸景点分散，按北线和南线分开排。 <div class="link-inline"><a href="https://www.fj.gov.cn/xwdt/mszx/202602/t20260213_7098189.htm">平潭公交接驳</a><a href="https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202404/t20240426_6439908.htm">蓝眼泪季节资料</a><a href="https://nynct.fujian.gov.cn/ztzl/xxny/202309/t20230904_6248852.htm">平潭小吃</a></div></td></tr>
+<tr><th scope="row">霞浦</th>
+      <td data-label="到达站"><strong>霞浦</strong></td>
+      <td data-label="从车站到景点">出站换三沙旅游专线或打车。东壁、花竹和东海一号各点之间留足转场时间，出海另算船程。 <div class="link-inline"><a href="https://nd.fjsen.com/wap/2026-05/02/content_32179116.htm">霞浦旅游专线</a></div></td></tr>
+<tr><th scope="row">湄洲岛</th>
+      <td data-label="到达站"><strong>莆田</strong></td>
+      <td data-label="从车站到景点">莆田站换 K09、D51 或 363 路到文甲码头，再坐轮渡。当天往返，把回程船和动车一起核对。 <div class="link-inline"><a href="https://pt.fjsen.com/xw/2026-04/28/content_32175867.htm">湄洲文旅交通指南</a><a href="https://www.mzmz.org.cn/ldbmfw.html?pageid=580481">轮渡资料</a></div></td></tr>
+<tr><th scope="row">武夷山</th>
+      <td data-label="到达站"><strong>南平市 / 武夷山北</strong></td>
+      <td data-label="从车站到景点">南平市站换有轨电车到景区南入口一带。武夷山北站换公交或打车。 <div class="link-inline"><a href="https://jtyst.fujian.gov.cn/zwgk/jtyw/gzdt/202201/t20220104_5806954.htm">南平有轨电车</a><a href="https://np.fjsen.com/2026-09/23/content_32257928.htm">两站接驳</a></div></td></tr>
+<tr><th scope="row">泰宁</th>
+      <td data-label="到达站"><strong>泰宁</strong></td>
+      <td data-label="从车站到景点">出站先去古城。大金湖和寨下大峡谷在县城外，再查旅游直通车或打车，提前安排返程。 <div class="link-inline"><a href="https://zhuanti.mct.gov.cn/xcszbwg2022/fujian/detail/2035.html">文旅部泰宁交通指南</a></div></td></tr>
+<tr><th scope="row">福鼎·太姥山</th>
+      <td data-label="到达站"><strong>太姥山</strong></td>
+      <td data-label="从车站到景点">出站乘 8 路或打车，约 10 分钟到游客中心，再换景区车。市区逛吃可另查福鼎站。 <div class="link-inline"><a href="https://www.fdxww.com/common/pictureArticle.html?id=116691">福鼎交通指南</a><a href="https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202508/t20250809_6989472.htm">福鼎风味</a></div></td></tr>
+<tr><th scope="row">连城·冠豸山</th>
+      <td data-label="到达站"><strong>冠豸山 / 冠豸山南</strong></td>
+      <td data-label="从车站到景点">冠豸山站近县城，换 13 路或 16 路。冠豸山南站动车车次较多，换客运专线到县城约 30 分钟。 <div class="link-inline"><a href="https://www.lcxgzs.cn/news/detail/id/6906">冠豸山景区接驳</a><a href="https://www.longyan.gov.cn/hd/zxft/wqhg/kjj_86187/">连城客家菜</a><a href="https://nynct.fj.gov.cn/ztzl/xxny/202501/t20250117_6704099.htm">连城芋子包</a></div></td></tr>
+<tr><th scope="row">宁德·屏南</th>
+      <td data-label="到达站"><strong>屏南</strong></td>
+      <td data-label="从车站到景点">衢宁铁路有少量动车和普速车。出站先搭 8 路到屏南汽车站，再换去白水洋或鸳鸯溪的公交。 <div class="link-inline"><a href="https://gaotie.bmgjx.com/station/pingnan/">屏南站车次</a><a href="https://www.ndwww.cn/xw/ndxw/2026/0611/326135.shtml">景区公交</a></div></td></tr>
+<tr><th scope="row">南靖土楼</th>
+      <td data-label="到达站"><strong>南靖 / 漳州</strong></td>
+      <td data-label="从车站到景点">南靖站查 6 路往云水谣。住漳州古城可查古城西 L5，去田螺坑再换景区车。山路接驳要留时间。 <div class="link-inline"><a href="https://zhangzhou.bendibao.com/tour/2025331/14529.shtm">南靖景区交通</a><a href="https://zzpd.fjsen.com/2026-08/10/content_32233240.htm">漳州文旅公交</a><a href="https://zhuanti.mct.gov.cn/xcszbwg2022/fujian/detail/2036.html">南靖和东山风味</a></div></td></tr>
+<tr><th scope="row">永定土楼</th>
+      <td data-label="到达站"><strong>龙岩</strong></td>
+      <td data-label="从车站到景点">再查往高头（承启楼）或湖坑（洪坑土楼群）的客运。各楼群分散，笔记对高北与洪坑的接驳说法不一，先选目的地，再查去回接驳。 <div class="link-inline"><a href="https://www.fjydnews.com/wap/2023-02/21/content_1489820.htm">龙岩至土楼客运</a></div></td></tr>
+<tr><th scope="row">龙岩·长汀</th>
+      <td data-label="到达站"><strong>长汀南</strong></td>
+      <td data-label="从车站到景点">出站可换 3 路、8 路进城区，约 20 分钟。入住古城附近后，主要景点可以步行。 <div class="link-inline"><a href="https://zhuanti.mct.gov.cn/xcss2024_xcyfw/fujian/detail/7472.html">文旅部长汀交通指南</a></div></td></tr></tbody>
+      </table>
+    </div>
+    <p class="rail-tip">按出发地和日期用 <a href="https://www.12306.cn/index/">铁路 12306</a> 核对往返车次，再看景区末班公交、接驳车或轮渡。下文的分钟数为所查班次的列车运行时间。</p>
+  </section>
+  <section id="routes" aria-labelledby="routes-heading">
+    <h2 id="routes-heading">可以连着玩的路线</h2>
+    <p class="section-intro">周末可以选福州和平潭，想一起看古城、土楼和海，可以把 4 天留给漳州。</p>
+    <div class="route-grid"><article class="route"><p class="route-type">周末轻松走</p>
+      <h3>福州 ＋ 平潭</h3><p>福州逛老街和平潭看风车各留一天。福州南到平潭有约 28 分钟的直达动车。</p>
+      <p class="route-path">福州南 → 平潭 <a href="https://train.qunar.com/train/tickets/fuzhounan-to-pingtan">班次参考</a></p></article>
+<article class="route"><p class="route-type">4 天吃喝看海</p>
+      <h3>漳州古城 ＋ 南靖 ＋ 东山岛</h3><p>古城 1 天、南靖 1 天、东山岛 2 天。漳州到云霄的直达动车约 25–30 分钟，再转车上岛。只有 3 天时，可以只玩古城和东山岛。</p>
+      <p class="route-path">漳州 → 云霄 <a href="https://trains.ctrip.com/TrainBooking/zhangzhou-yunxiao/dongche">班次参考</a></p></article>
+<article class="route"><p class="route-type">滩涂与徒步</p>
+      <h3>霞浦 ＋ 太姥山</h3><p>先在霞浦住一晚拍朝暮，再去太姥山走岩洞。从霞浦到太姥山查到约 14 分钟的直达车，景点间的接驳另算。</p>
+      <p class="route-path">霞浦 → 太姥山 <a href="https://trains.ctrip.com/trainbooking/xiapu-taimushan">班次参考</a></p></article>
+<article class="route"><p class="route-type">客家古城与丹霞</p>
+      <h3>长汀 ＋ 冠豸山</h3><p>长汀逛古城吃客家菜，连城乘船看石门湖。长汀南和冠豸山南之间有动车，连城方向下车再换客运。</p>
+      <p class="route-path">长汀南 → 冠豸山南 <a href="https://zhuanti.mct.gov.cn/xcss2024_xcyfw/fujian/detail/7472.html">文旅部交通资料</a></p></article></div>
+  </section>
+  <section id="notes" aria-labelledby="notes-heading">
+    <h2 id="notes-heading">147 篇小红书笔记</h2>
+    <p class="section-intro">样本发表于 2025 年 11 月至 2026 年 12 月。按目的地检索、读取正文并去重，剔除正文信息过少及明显招徕的内容。展开目的地查看原帖、作者、日期和主题。</p>
+    <div class="shortlist note-findings" aria-label="样本中反复出现的体验">
+      <div><strong>海岸线各有看点</strong><p>东山岛 12 篇中 11 篇提到南门湾。平潭 12 篇中 10 篇提到北线风车海岸。霞浦 15 篇中 12 篇提到东壁或小皓。</p></div>
+      <div><strong>山水行程的核心体验</strong><p>武夷山 12 篇中 10 篇提到九曲溪，12 篇都提到大红袍或茶山步道。泰宁 11 篇中有 9 篇提到大金湖，也有 7 篇谈到景区间交通。</p></div>
+      <div><strong>第一次看土楼</strong><p>南靖 11 篇中 10 篇提到田螺坑，6 篇提到云水谣。永定 10 篇都提到承启楼或高北土楼群。提及次数仅对应本篇样本。</p></div>
+    </div>
+    <div class="notes-controls" id="notes-controls" hidden>
+      <label for="note-query">搜索笔记<input id="note-query" type="search" placeholder="目的地、主题或作者"></label>
+      <output for="note-query" id="match-status" aria-live="polite">147 篇</output>
+    </div>
+    <div class="note-groups"><details class="note-group">
+      <summary><span>福州市区</span><span>10 篇</span></summary>
+      <ol><li value="1"><div><a href="https://www.xiaohongshu.com/explore/6b23554a000000000401d589?xsec_token=ABQQCVwvQcZjhCZZDDHQC_TJIeD3Dz14xyJz9dgCieEm4=&amp;xsec_source=pc_feed">福州24hCity walk！喜木人狂喜！</a></div><small>平仄 · 2026-12-17 · 三坊七巷、烟台山</small></li><li value="2"><div><a href="https://www.xiaohongshu.com/explore/6b1665b7000000001203b12b?xsec_token=ABPArTLeYTeOYH3Sj6SGVJVD6XllQ22-MWIF649buXctc=&amp;xsec_source=pc_feed">福州周末游😍保姆级手绘地图直接走</a></div><small>塔塔 · 2026-12-07 · 三坊七巷、烟台山、上下杭、西湖、鼓山</small></li><li value="3"><div><a href="https://www.xiaohongshu.com/explore/6b0e8905000000002c035228?xsec_token=ABnToVxIwkUt5moMZxtKpT5e9ld_VvyppxZmTrASWCD5U=&amp;xsec_source=pc_feed">📍福州｜来福喽～“虎纠” 72小时逛吃逛吃</a></div><small>汤圆17 · 2026-12-01 · 三坊七巷、烟台山、上下杭、福州小吃</small></li><li value="4"><div><a href="https://www.xiaohongshu.com/explore/6af2db7b000000002a03a225?xsec_token=AB-n8CIGr2fniIfobsLHaqmJLZb4a7fOkFk6TrIE4CcSs=&amp;xsec_source=pc_feed">福州4天3晚慢度假｜不赶行程 纯分享篇</a></div><small>爱旅游 留下关注 · 2026-11-10 · 三坊七巷、烟台山、上下杭、福州小吃、地铁</small></li><li value="5"><div><a href="https://www.xiaohongshu.com/explore/6ab282850000000035013fa5?xsec_token=ABDpz0b5TZt8DZxHYaKzLJzT_RBLR7KabiRFIwtKrlIGc=&amp;xsec_source=pc_feed">熬夜整理📕福州三天两晚city walk攻略❕</a></div><small>爱吃的一勺油^ · 2026-09-22 · 三坊七巷、烟台山、上下杭、西湖、鼓山</small></li><li value="6"><div><a href="https://www.xiaohongshu.com/explore/6a9ea3290000000012001ce5?xsec_token=ABtBdFLfywkDBrhYeVKZqe7fZRq4eB6ASaBJHgINhzCe4=&amp;xsec_source=pc_feed">福州旅游攻略｜3天2夜手绘保姆级路线</a></div><small>Liiy · 2026-09-07 · 三坊七巷、烟台山、上下杭、西湖、鼓山</small></li><li value="7"><div><a href="https://www.xiaohongshu.com/explore/6a7297f40000000033036381?xsec_token=AB-uuEqrFixpRUfEhYKmAVO0tLXtY5Yjo8fLzp37RnqOs=&amp;xsec_source=pc_feed">第一次去福州，请直接复制这条2日游路线！！</a></div><small>陈小凡 · 2026-08-05 · 三坊七巷、烟台山、鼓山、地铁</small></li><li value="8"><div><a href="https://www.xiaohongshu.com/explore/6a5c76d7000000001302403d?xsec_token=ABsYxjeQclYk8JPRvhS0JyCPHhxJcJ0BYJZHc67Fzf_Ko=&amp;xsec_source=pc_feed">第一次去福州，请直接复制这条路线❗</a></div><small>京枫Jerry · 2026-07-19 · 三坊七巷、烟台山、地铁</small></li><li value="9"><div><a href="https://www.xiaohongshu.com/explore/6a033d320000000008003cee?xsec_token=ABzdBYQd6K629xGMe1hzrSRoSgSdssgiUUEjq4FEn21b8=&amp;xsec_source=pc_feed">福州4天3晚｜不赶不累 懒人版攻略</a></div><small>可可爱爱没有脑袋 · 2026-05-12 · 三坊七巷、烟台山、上下杭、西湖、鼓山</small></li><li value="10"><div><a href="https://www.xiaohongshu.com/explore/69c3ad2a000000001a029156?xsec_token=ABh6jyiH6Uw7xvWSFyr5GklrxMHtS1p5QeH6bkAdJObhE=&amp;xsec_source=pc_feed">春假去福州🌿4天3晚亲子悠闲游攻略🍃</a></div><small>大大大西瓜🍉 · 2026-03-25 · 三坊七巷、烟台山、上下杭、西湖、福州小吃</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>平潭</span><span>12 篇</span></summary>
+      <ol><li value="11"><div><a href="https://www.xiaohongshu.com/explore/6b23c43a000000001100fea6?xsec_token=ABQQCVwvQcZjhCZZDDHQC_TAWHD-mbxLTIUkHlJ2VNWOU=&amp;xsec_source=pc_feed">12月的福建·平潭岛，风很大！</a></div><small>热爱旅行的wen · 2026-12-17 · 北部风车海岸、北港村、坛南湾、龙王头、仙人井</small></li><li value="12"><div><a href="https://www.xiaohongshu.com/explore/6b055063000000001803be0d?xsec_token=ABB6okc2uCNK_SgjBC13Y_A84hEmGmQ4hhJdz2uEM17zE=&amp;xsec_source=pc_feed">平潭看海，有种岁月静好的美</a></div><small>Promise舞小天 · 2026-11-24 · 北部风车海岸、坛南湾、海风、自驾或租车</small></li><li value="13"><div><a href="https://www.xiaohongshu.com/explore/6afe5617000000001b01fbc0?xsec_token=AB5uo2ZboxoQsaJqbKhnJrbMkLTJhRXmklOxRljU5sRKM=&amp;xsec_source=pc_feed">福建行：平潭：大陆距离台湾最近的地方</a></div><small>阿婆罗 · 2026-11-19 · 蓝眼泪</small></li><li value="14"><div><a href="https://www.xiaohongshu.com/explore/6af126ca0000000034037488?xsec_token=AB5JMZqAWogkYDbYzTNWMDoP1fuIEi2Js3RTnNWbbtMsA=&amp;xsec_source=pc_feed">福州➡️平潭自驾一日游攻略（不特种兵版）</a></div><small>小鱼爱吃鱼 · 2026-11-09 · 北部风车海岸、北港村、仙人井、海风、自驾或租车</small></li><li value="15"><div><a href="https://www.xiaohongshu.com/explore/6ab7b562000000001b01fc12?xsec_token=ABu3raVlVtJRHSwXFlN0Pq3K0pIWEWNrZ5uw3UzSTPrGg=&amp;xsec_source=pc_feed">十一福州旅游平潭篇｜两天一夜海岛攻略</a></div><small>糖水小主理人 · 2026-09-26 · 北部风车海岸、北港村、坛南湾、龙王头、仙人井</small></li><li value="16"><div><a href="https://www.xiaohongshu.com/explore/6ab5340a000000001c02e9fe?xsec_token=ABXPItpKkatg1cWCEammU3CWtIN5fQ7AuAtg5EtcMerSk=&amp;xsec_source=pc_feed">平潭旅游攻略｜3天2晚路线安排🏝️</a></div><small>洋芋是个小卷毛 · 2026-09-25 · 北部风车海岸、北港村、海风、自驾或租车</small></li><li value="17"><div><a href="https://www.xiaohongshu.com/explore/6a8b2f9f000000003703eafc?xsec_token=ABJhfs728xehSglwt17pi_G5_ajHhHAr5k7ovpcENsk9M=&amp;xsec_source=pc_feed">外地人福州平潭自驾一日往返的经验教训</a></div><small>十五的团子 · 2026-08-24 · 北部风车海岸、坛南湾、海风、自驾或租车</small></li><li value="18"><div><a href="https://www.xiaohongshu.com/explore/6a868a8b0000000033013dc9?xsec_token=ABwDhazq3iid_gJVfc6AZ--SZPKBhPD0bruI7TKgr7V6Y=&amp;xsec_source=pc_feed">平潭3天2晚保姆级攻略｜路线+交通+预算</a></div><small>狒狒 · 2026-08-20 · 北部风车海岸、北港村、坛南湾、龙王头、仙人井</small></li><li value="19"><div><a href="https://www.xiaohongshu.com/explore/6a65fef8000000001c0133d0?xsec_token=AB5MNE_H3NhQmQrAUyaPHO2_Sg_zcVQWr-rI-uR_4qPyU=&amp;xsec_source=pc_feed">平潭岛完整版游玩路线，三天两晚足够了</a></div><small>JC.P · 2026-07-26 · 北部风车海岸、北港村、坛南湾、龙王头、仙人井</small></li><li value="20"><div><a href="https://www.xiaohongshu.com/explore/6a2bc5840000000008000e8a?xsec_token=ABF4ViG9NEthrucIUN5UsAVq5Dhi_6ercX-SLNXBmNwSo=&amp;xsec_source=pc_feed">北京出发｜平潭岛2天1夜遛娃攻略</a></div><small>爱做辅食的小鱼妈妈 · 2026-06-12 · 北部风车海岸、北港村、坛南湾、龙王头、海风</small></li><li value="21"><div><a href="https://www.xiaohongshu.com/explore/69e19567000000001e00ee00?xsec_token=ABExfCP6u-OtDx-bm3ZXHWYw1ZR4evrrNrg6pt989wmLs=&amp;xsec_source=pc_feed">谁懂啊！平潭真的把海岛浪漫焊死了🌊</a></div><small>77 · 2026-04-17 · 北部风车海岸、北港村、坛南湾、龙王头、仙人井</small></li><li value="22"><div><a href="https://www.xiaohongshu.com/explore/6997c2c1000000000a02af25?xsec_token=ABKhEh2X8dLCRKC8zYaKu6mca2sBuzLM78ifc2NMi61RE=&amp;xsec_source=pc_feed">平潭，也算来过了</a></div><small>蔷薇的流水账 · 2026-02-20 · 龙王头、自驾或租车</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>东山岛</span><span>12 篇</span></summary>
+      <ol><li value="23"><div><a href="https://www.xiaohongshu.com/explore/6b17f5ef00000000260137af?xsec_token=ABxEnboirS7i5biJwoSpPkFpVa8r3RXmkA9Rj9Wc2p8Og=&amp;xsec_source=pc_feed">淡季逛东山岛，体验感超舒服</a></div><small>橘子味 · 2026-12-08 · 南门湾、顶街或文公祠、苏峰山、南屿双面海、马銮湾</small></li><li value="24"><div><a href="https://www.xiaohongshu.com/explore/6b067b77000000002903e33f?xsec_token=AB8RKcmUxCkwVSKzK0QiDy2ytG7pe6i4HyBNEYaUCaFTo=&amp;xsec_source=pc_feed">📍11.25东山岛实况。。。</a></div><small>美味不晚安 · 2026-11-25 · 南门湾</small></li><li value="25"><div><a href="https://www.xiaohongshu.com/explore/6ae41d58000000001a017a7e?xsec_token=ABusJGKhUQ5xk3ADicRgrMAIapwOuW75WkKAxXA1VkbGc=&amp;xsec_source=pc_feed">漳州、东山岛3日亲子游</a></div><small>99出发 · 2026-10-30 · 南门湾、顶街或文公祠、苏峰山、南屿双面海、潮汐</small></li><li value="26"><div><a href="https://www.xiaohongshu.com/explore/6adb23ed000000003103529c?xsec_token=AB_7iexpBZBX8B_2bI685FFHvdmGFZ_lwn8dsI-TNCOYQ=&amp;xsec_source=pc_feed">福建小众旅游🌊东山岛两天一夜逛吃攻略！</a></div><small>是Liz不是荔枝 · 2026-10-23 · 南门湾、顶街或文公祠、苏峰山、金銮湾、南屿双面海</small></li><li value="27"><div><a href="https://www.xiaohongshu.com/explore/6ab61a8b000000001c02fc01?xsec_token=AB2ZQlbpncmciSOVPrdvnR1NZXdseW8JQtkpvAxg74fsc=&amp;xsec_source=pc_feed">东山岛🌊满足了我对海岛的所有想象❗❗</a></div><small>豆乳v化 · 2026-09-25 · 南门湾、顶街或文公祠、苏峰山、金銮湾、南屿双面海</small></li><li value="28"><div><a href="https://www.xiaohongshu.com/explore/6a8ab7140000000038000b04?xsec_token=ABxopCWuZ4Y5tleE3VMSJ0TZell9lOAjJp7YCJRXRgvnQ=&amp;xsec_source=pc_feed">东山岛2日攻略🏝️可以直接复制的逛吃拍路线</a></div><small>叫什么廖 · 2026-08-23</small></li><li value="29"><div><a href="https://www.xiaohongshu.com/explore/6a86e1140000000033013ab0?xsec_token=ABwDhazq3iid_gJVfc6AZ--dtQliRYqtfCHhxsWGnVGeU=&amp;xsec_source=pc_feed">东莞-漳州古城-东山岛3天2晚（不赶行程版）</a></div><small>麦麦不吃香菜 · 2026-08-22 · 南门湾、顶街或文公祠、金銮湾、南屿双面海、云霄站接驳</small></li><li value="30"><div><a href="https://www.xiaohongshu.com/explore/6a86ec67000000002702a925?xsec_token=ABwDhazq3iid_gJVfc6AZ--TDMTTd2guTiuLxEAl8reNo=&amp;xsec_source=pc_feed">听劝！漳州+东山岛4天3晚这么走真的不累🌊</a></div><small>半打番茄 · 2026-08-20 · 南门湾、顶街或文公祠、金銮湾、铜陵镇住宿、海鲜或小吃</small></li><li value="31"><div><a href="https://www.xiaohongshu.com/explore/6a858fee0000000029033952?xsec_token=AB77Fc_EhEN1r20Or5NW2B60t2gm81U16F1BkyGMhW0JY=&amp;xsec_source=pc_feed">漳州 东山岛《左耳》取景地值得去吗？</a></div><small>夏月 · 2026-08-19 · 南门湾、顶街或文公祠、马銮湾</small></li><li value="32"><div><a href="https://www.xiaohongshu.com/explore/6a2a2b79000000002101bb8c?xsec_token=AB8ymj2vfD0pKil9Ln93BTxFm0qhr31Okf5JjofO1KCpw=&amp;xsec_source=pc_feed">福建漳州东山岛旅游攻略</a></div><small>小破孩儿lily · 2026-06-11 · 南门湾、顶街或文公祠、南屿双面海、潮汐、云霄站接驳</small></li><li value="33"><div><a href="https://www.xiaohongshu.com/explore/69fcb328000000001a02e1a8?xsec_token=ABO8PnERklUxUfs2ckEFFQAhj6ClC6O2kNQlXYJ3wdgYg=&amp;xsec_source=pc_feed">🏮 漳州两天一晚：古城，土楼，东山岛</a></div><small>易行 · 2026-05-07 · 南门湾、顶街或文公祠、苏峰山、南屿双面海、潮汐</small></li><li value="34"><div><a href="https://www.xiaohongshu.com/explore/695b8983000000001a02a0e0?xsec_token=ABjt0c9v86WT0BjEDP3EYW-krfiKnmD_Fj0j6iJXDSGAo=&amp;xsec_source=pc_feed">🌊漳州+东山岛，淡季太好逛啦！</a></div><small>潇洒一天是一天 · 2026-01-05 · 南门湾、顶街或文公祠、苏峰山、金銮湾、南屿双面海</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>南靖土楼</span><span>11 篇</span></summary>
+      <ol><li value="35"><div><a href="https://www.xiaohongshu.com/explore/6b216576000000000e00296c?xsec_token=ABmrtW5XHmDSe7VxnJ1vtUpU2rLJkJsV-feQKXMji5THY=&amp;xsec_source=pc_feed">福建南靖龙岩土楼第三天</a></div><small>乡村景观实验室 · 2026-12-16</small></li><li value="36"><div><a href="https://www.xiaohongshu.com/explore/6b20e80b000000000a03cb68?xsec_token=AB95tMSGkwkOtj323r9hLY_QKqxwAbyNTEJspF5KzYXBI=&amp;xsec_source=pc_feed">📍南靖・田螺坑｜四菜一汤</a></div><small>卡戴珊的倔强 · 2026-12-15 · 田螺坑</small></li><li value="37"><div><a href="https://www.xiaohongshu.com/explore/6b1f95df000000000a03f0f3?xsec_token=AByrdl04RBIwyz6qx0_Wg0-ll5arpdGWupGIuR8YlYjL4=&amp;xsec_source=pc_feed">漳州两天一夜｜古城烟火+南靖土楼世遗打卡</a></div><small>黑狐 · 2026-12-14 · 田螺坑、云水谣、裕昌楼、古榕和水车</small></li><li value="38"><div><a href="https://www.xiaohongshu.com/explore/6b13dc45000000002802342c?xsec_token=ABf-NfJwj8R6od0NLq3BfsVJuoL4trjOtOp4A5SauPLDc=&amp;xsec_source=pc_feed">田螺坑土楼群</a></div><small>海风 · 2026-12-05 · 田螺坑</small></li><li value="39"><div><a href="https://www.xiaohongshu.com/explore/6b136bc8000000001003cb2b?xsec_token=ABf-NfJwj8R6od0NLq3BfsVKTxhDUMqc1lNACnemTV7Yk=&amp;xsec_source=pc_feed">南靖土楼，不自驾先选一条线</a></div><small>小阳漫游记 · 2026-12-05 · 田螺坑、云水谣、景区票与接驳</small></li><li value="40"><div><a href="https://www.xiaohongshu.com/explore/6b127362000000000f02bff1?xsec_token=ABbsP3wRvX8B70iLliTRdXSAyAsE2RYXw_2avCnR3kZNs=&amp;xsec_source=pc_feed">12月去福建｜走进电影里的云水谣🎬</a></div><small>云游攻略部 · 2026-12-04 · 田螺坑、云水谣、裕昌楼、塔下村、古榕和水车</small></li><li value="41"><div><a href="https://www.xiaohongshu.com/explore/6b1165fb000000002503986c?xsec_token=ABplzMh5ItlAI7HnkEkHRH5E2lhDEveUrlcgdCETmQf3o=&amp;xsec_source=pc_feed">南靖土楼</a></div><small>赵大妮子 · 2026-12-03 · 田螺坑、云水谣、古榕和水车</small></li><li value="42"><div><a href="https://www.xiaohongshu.com/explore/6b0fd58c000000002900c438?xsec_token=ABVyfR1-IoHOJdB-yviwF0xn-VCUeI5R55SyrS5HFlc08=&amp;xsec_source=pc_feed">南靖田螺坑土楼群｜游客中心距土楼十余公里，</a></div><small>云杉Spruce · 2026-12-02 · 田螺坑、裕昌楼、塔下村、景区票与接驳、土楼登楼</small></li><li value="43"><div><a href="https://www.xiaohongshu.com/explore/6b0ba8610000000024031cb2?xsec_token=ABgkw6OWhkEUipEhglUzlRP3ogqKYb-4mhwb8uwjdOWzg=&amp;xsec_source=pc_feed">莆田自驾🚗｜打卡田螺坑百年土楼四菜一汤🛖</a></div><small>盖盖 · 2026-11-29 · 田螺坑、云水谣、裕昌楼</small></li><li value="44"><div><a href="https://www.xiaohongshu.com/explore/6b04f958000000001c033b92?xsec_token=AB0MCcAkyPb0jZ1B3CfvykPouZ79IRsvEUy4SfpX_88DY=&amp;xsec_source=pc_feed">田螺坑土楼群，一桌跨越百年的四菜一汤</a></div><small>刹海 · 2026-11-24 · 田螺坑</small></li><li value="45"><div><a href="https://www.xiaohongshu.com/explore/6adaee93000000002c010a54?xsec_token=ABqC5z6I83ixHeWrFMslc7yMueEUboje9LUB6F0riEwcc=&amp;xsec_source=pc_feed">漳州土楼(南靖)攻略</a></div><small>小石头旅行记 · 2026-10-23 · 田螺坑、云水谣、裕昌楼、景区票与接驳</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>漳州古城</span><span>11 篇</span></summary>
+      <ol><li value="46"><div><a href="https://www.xiaohongshu.com/explore/6b100fc7000000002900d06c?xsec_token=AB_4mjHhZIz_G8bNg5SD-HT_3PUTu6S--Ofux5ph5vijs=&amp;xsec_source=pc_feed">边吃边打卡漳州古城景点，3h人均20r扶墙走</a></div><small>美好发发生 · 2026-12-02 · 古城小吃、文庙和牌坊、木偶戏、骑楼和街巷</small></li><li value="47"><div><a href="https://www.xiaohongshu.com/explore/6aceee7e000000001b020d7a?xsec_token=ABYHNOyuEYBNeYVk04NJB03g9u8hjy_LmtILKVyYXkVWw=&amp;xsec_source=pc_feed">漳州落地签已拍不欠，漳州古城游之不绕路版</a></div><small>malaixiyadadadadayouji · 2026-10-14 · 古城小吃、文庙和牌坊、骑楼和街巷、古城范围</small></li><li value="48"><div><a href="https://www.xiaohongshu.com/explore/6abf50c8000000001500458f?xsec_token=ABltv9WJ351HmSTbaNkYZBUeeoAcV-AC2HyyNUKwnhWeY=&amp;xsec_source=pc_feed">📍 𝐙𝐡𝐚𝐧𝐠 𝐳𝐡𝐨𝐮漳州古城</a></div><small>圆圆圆 · 2026-10-02 · 古城小吃</small></li><li value="49"><div><a href="https://www.xiaohongshu.com/explore/6ab86ee20000000001009f66?xsec_token=ABVUxpLbtI2GuSRyDiktQw-cVf6Cffk_AXhO_aRMsWZYc=&amp;xsec_source=pc_feed">国庆来漳州古城！看这篇攻略就够了！！！</a></div><small>美味不晚安 · 2026-09-27 · 古城小吃、文庙和牌坊、木偶戏、骑楼和街巷、古城范围</small></li><li value="50"><div><a href="https://www.xiaohongshu.com/explore/6aa16706000000002600a3a7?xsec_token=ABCYFM_-2J6TXD94dDwkILGuyQIVIQ1xiYaYoC4Zikh-M=&amp;xsec_source=pc_feed">记录我在漳州古城待一天都吃了啥</a></div><small>马铃薯大王 · 2026-09-09 · 古城范围</small></li><li value="51"><div><a href="https://www.xiaohongshu.com/explore/6a8c08990000000017003502?xsec_token=ABn_ew8NtExROTa0YJXJNHApH-xOIkAKBlacNp3gX_irk=&amp;xsec_source=pc_feed">漳州2天1夜 Citywalk｜慢逛老城泡温泉吃小吃</a></div><small>出逃小旅客 · 2026-08-24 · 古城小吃、文庙和牌坊、古城范围</small></li><li value="52"><div><a href="https://www.xiaohongshu.com/explore/6a32beaa000000000f01cb33?xsec_token=AB8P0KPnNWIuu2JB-LYzjS0ENnJwE9rCiVZoTfD5hkHp4=&amp;xsec_source=pc_feed">漳州📍2天1夜 周末懒人版吃喝玩超全攻略</a></div><small>小美环游记 · 2026-06-17 · 古城小吃、文庙和牌坊、木偶戏、古城范围</small></li><li value="53"><div><a href="https://www.xiaohongshu.com/explore/69e1ab600000000020038558?xsec_token=ABExfCP6u-OtDx-bm3ZXHWYz7MOjg-KGPuTESWTxsBptM=&amp;xsec_source=pc_feed">福州→漳州一日往返｜懒人无痛逛吃全攻略✨</a></div><small>黄慌慌 · 2026-04-17 · 古城小吃、文庙和牌坊、骑楼和街巷、古城范围、演出时段</small></li><li value="54"><div><a href="https://www.xiaohongshu.com/explore/69d8d16c000000001f0034b6?xsec_token=ABeueWOSZ3kuRaJi_1Vub3rYrByNZoIggch4Hpdy5qFIc=&amp;xsec_source=pc_feed">漳州古城，一日慢时光</a></div><small>今天我要去哪儿呢 · 2026-04-10 · 古城小吃</small></li><li value="55"><div><a href="https://www.xiaohongshu.com/explore/69c5f41f0000000023013c17?xsec_token=ABLm9-tPoLTqUdw2zUpivNYOYCtYoEMeiuhB_VtuiOTOw=&amp;xsec_source=pc_feed">漳州古城一人citywalk逛吃路线（感谢网友版</a></div><small>🌈Leimu在Amoy · 2026-03-27 · 古城小吃、文庙和牌坊、木偶戏</small></li><li value="56"><div><a href="https://www.xiaohongshu.com/explore/69b2d9dd000000000601f34e?xsec_token=ABe_DGxBx7tpzpuZF7qsUm9XBo1jWqhFkiGjzoxeVvfEw=&amp;xsec_source=pc_feed">漳州古城｜美食攻略</a></div><small>Alan · 2026-03-12 · 古城小吃、骑楼和街巷</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>霞浦</span><span>15 篇</span></summary>
+      <ol><li value="57"><div><a href="https://www.xiaohongshu.com/explore/6b123810000000000a03d97e?xsec_token=ABbsP3wRvX8B70iLliTRdXSOyNbQ92YeOTGw70GWIKzvY=&amp;xsec_source=pc_feed">霞浦</a></div><small>自由行走 · 2026-12-04 · 东壁或小皓、花竹或北岐日出、东海一号沿线、四礵列岛、潮汐和光线</small></li><li value="58"><div><a href="https://www.xiaohongshu.com/explore/6afd1bcf000000002b037511?xsec_token=ABAM8Ky_Y-abX7OASqgboqYKuS0m8JrqiEiBoF5jXcI-s=&amp;xsec_source=pc_feed">周末27小时杭州出发在霞浦自驾，人均1000</a></div><small>六六的环球美梦 · 2026-11-18 · 东壁或小皓、东海一号沿线、自驾或包车</small></li><li value="59"><div><a href="https://www.xiaohongshu.com/explore/6ac3436c0000000001008b95?xsec_token=ABW5ZKgW1PFTW1RPBRQtaNSt3K5DZ8g906HVv5gfUxvTo=&amp;xsec_source=pc_feed">福州一霞浦一东壁村一日游好逛路线</a></div><small>大新央 · 2026-10-05 · 东壁或小皓、潮汐和光线、自驾或包车</small></li><li value="60"><div><a href="https://www.xiaohongshu.com/explore/6abe2b260000000018017b60?xsec_token=ABiIysThwWqdo87trewU-InyTD83IjsPCt00L6P9rV3IU=&amp;xsec_source=pc_feed">霞浦3天2夜｜被严重低估的海边小城</a></div><small>哆啦爱吃铜锣烧 · 2026-10-01 · 嵛山岛、船班</small></li><li value="61"><div><a href="https://www.xiaohongshu.com/explore/6a74a45e000000002402cc00?xsec_token=ABkote8u1mrRilDNHCQoHiHgOLEknWYK6023QjlOslcUM=&amp;xsec_source=pc_feed">oh！霞浦！</a></div><small>白富草莓🍓 · 2026-08-06 · 东海一号沿线、潮汐和光线</small></li><li value="62"><div><a href="https://www.xiaohongshu.com/explore/6a7386ec00000000270235bf?xsec_token=ABlScRoQ2X-i2bLiYvl87aa21szDNMdTy_612e-Xr7KKo=&amp;xsec_source=pc_feed">谁懂！霞浦东壁村也太好拍了📸</a></div><small>枳荷曲橘 · 2026-08-06 · 东壁或小皓、花竹或北岐日出</small></li><li value="63"><div><a href="https://www.xiaohongshu.com/explore/6a69851a000000000f02bb6b?xsec_token=ABtY3o2BrwdsveRm6Di8aNeAkSc86_0JUHinLAfhr_OMk=&amp;xsec_source=pc_feed">霞浦2日懒人精简攻略｜普通游客真实体验版</a></div><small>晚晚 · 2026-07-29 · 东壁或小皓、花竹或北岐日出、东海一号沿线、潮汐和光线、自驾或包车</small></li><li value="64"><div><a href="https://www.xiaohongshu.com/explore/6a5f8a790000000011012f71?xsec_token=ABdqvjCHRxRMhwz3PnlG2KxdzGm-_GeIisol5o49k7vUs=&amp;xsec_source=pc_feed">要多出去溜达溜达～霞浦3天2夜攻略</a></div><small>momo · 2026-07-21 · 东壁或小皓、花竹或北岐日出、东海一号沿线、潮汐和光线、自驾或包车</small></li><li value="65"><div><a href="https://www.xiaohongshu.com/explore/6a42882f000000002103c9f0?xsec_token=ABHlHHbNgzT_NFDIo8g8gM2ec3wiaTNPAM7SSmNntc3zU=&amp;xsec_source=pc_feed">四礵列岛露营游玩详细攻略｜只讲重点</a></div><small>王初三 · 2026-06-29 · 东壁或小皓、东海一号沿线、四礵列岛、船班</small></li><li value="66"><div><a href="https://www.xiaohongshu.com/explore/6a37f9a9000000001503f6eb?xsec_token=ABSM89A2pnzyzW4IdTdzBc0Kzonxho2oEgHNmAPL80cQE=&amp;xsec_source=pc_feed">⛰️霞浦+东壁村+嵛山岛3天2晚全攻略！</a></div><small>爱美的小仙女 · 2026-06-23 · 东壁或小皓、花竹或北岐日出、嵛山岛、自驾或包车、船班</small></li><li value="67"><div><a href="https://www.xiaohongshu.com/explore/6a300447000000001702cd50?xsec_token=ABhzdJMOl2Jgot93TgQaaNzdXGRiGTUursvgUjPH3rWm8=&amp;xsec_source=pc_feed">霞浦的旅行结算时刻live✨</a></div><small>一只牛角包🥐 · 2026-06-15 · 四礵列岛</small></li><li value="68"><div><a href="https://www.xiaohongshu.com/explore/6a0d8c0b00000000070125f2?xsec_token=ABpsyqsRaTVgvWCpdGga_EDw_2BFXR0doEEZ4q29QIZDA=&amp;xsec_source=pc_feed">🏖️霞浦 | 东壁村夜景</a></div><small>贝朵♀楠 · 2026-05-20 · 东壁或小皓</small></li><li value="69"><div><a href="https://www.xiaohongshu.com/explore/69f9e9b5000000002202816a?xsec_token=ABMkufoxznE10JB-CTiF1D3allxjafu3pdmbLUsb8m1ms=&amp;xsec_source=pc_feed">福建霞浦4天3晚遛娃攻略，5000元搞定</a></div><small>柚子妈youzi · 2026-05-05 · 东壁或小皓、东海一号沿线、四礵列岛、嵛山岛、自驾或包车</small></li><li value="70"><div><a href="https://www.xiaohongshu.com/explore/69e7447c000000001a02c7e6?xsec_token=ABYDV6uRvv23RtNA_vpLgA7SFAMBJRktzb-XpQjKnO8iI=&amp;xsec_source=pc_feed">福建 四礵列岛｜跳岛看人间塞达</a></div><small>人＋木＝休 · 2026-04-21 · 东壁或小皓、四礵列岛</small></li><li value="71"><div><a href="https://www.xiaohongshu.com/explore/697b32e2000000002801d43d?xsec_token=ABorcpb_QwLOUq4RShRLdXP_zJXgBNZWAEW3b9DZ6aJto=&amp;xsec_source=pc_feed">霞浦2天1晚攻略</a></div><small>陈小兆 · 2026-01-29 · 东壁或小皓、东海一号沿线、潮汐和光线、自驾或包车</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>福鼎太姥山</span><span>10 篇</span></summary>
+      <ol><li value="72"><div><a href="https://www.xiaohongshu.com/explore/6ae44fd100000000260242e4?xsec_token=ABusJGKhUQ5xk3ADicRgrMAHZrIKOGLDyjpfqQYoatF3k=&amp;xsec_source=pc_feed">0️⃣费用｜福鼎太姥山游玩详细路线篇</a></div><small>白白 · 2026-10-31 · 一线天、钻洞和岩缝、步行强度、景区接驳、短线长线</small></li><li value="73"><div><a href="https://www.xiaohongshu.com/explore/6acce8060000000018011b01?xsec_token=AByZXKK0SBlP82h4YDiuAd2CpnO47h70w_EYalEch5sWE=&amp;xsec_source=pc_feed">杭州出发3h｜📍太姥山钻洞攻略｜人均700</a></div><small>胖虎（老头子版） · 2026-10-12 · 一线天、钻洞和岩缝、步行强度、景区接驳</small></li><li value="74"><div><a href="https://www.xiaohongshu.com/explore/6ac9fd71000000001a026b38?xsec_token=ABEYRfxN0M--atMRQZoXhZreHNNEl7PFJu1_5oBn_qHec=&amp;xsec_source=pc_feed">福鼎太姥山一日游</a></div><small>柠檬气泡水～ · 2026-10-10 · 一线天、步行强度、景区接驳、短线长线、福鼎小吃</small></li><li value="75"><div><a href="https://www.xiaohongshu.com/explore/6abf3846000000000201071b?xsec_token=ABltv9WJ351HmSTbaNkYZBUUnK8pUsO0KE8HfCcrNVS-U=&amp;xsec_source=pc_feed">10.2太姥山体验感极好</a></div><small>烨子啦啦啦 · 2026-10-02 · 一线天、钻洞和岩缝、步行强度</small></li><li value="76"><div><a href="https://www.xiaohongshu.com/explore/6a892d7c000000003301a1c4?xsec_token=ABrBup1wbyo8UnF6qLvBy03fV8BwX9dSVGimXXSO93_DA=&amp;xsec_source=pc_feed">福州出发｜太姥山一日游⛰️海上仙都</a></div><small>114 · 2026-08-22 · 一线天、步行强度、景区接驳、短线长线</small></li><li value="77"><div><a href="https://www.xiaohongshu.com/explore/6a48f3680000000015025355?xsec_token=AB2CZY-CosTx27lWS1YvsTdQZrh5Z6J7-1_Y5z1jwlDrU=&amp;xsec_source=pc_feed">太姥山带娃带长辈·轻松不累精华路线</a></div><small>都外婆的幸福钩织 · 2026-07-04 · 一线天、钻洞和岩缝、步行强度、景区接驳</small></li><li value="78"><div><a href="https://www.xiaohongshu.com/explore/69e223c1000000002100745e?xsec_token=ABUz1IwUbIQpYQ1g8SKR4dhtgurEYdAFpSi8V165XG7rw=&amp;xsec_source=pc_feed">每周爬一座山！这次爬太姥山</a></div><small>圆子芝士 · 2026-04-17 · 一线天、步行强度</small></li><li value="79"><div><a href="https://www.xiaohongshu.com/explore/69998e7b000000000a03cddd?xsec_token=AB2eLoKJTS_4xsuRrzmLaUyE2KGxo4vLbqQP3trksxnas=&amp;xsec_source=pc_feed">宁德太姥山带娃一日游</a></div><small>可可 · 2026-02-21 · 一线天、步行强度、景区接驳</small></li><li value="80"><div><a href="https://www.xiaohongshu.com/explore/697cbd4b000000001a02c539?xsec_token=ABwbo-PfrMynhf0usNBycbbHmLw7frUxO79XkM3Z9lNck=&amp;xsec_source=pc_feed">福鼎+太姥山｜两日超详细攻略📒</a></div><small>富贵包子 · 2026-01-31 · 一线天</small></li><li value="81"><div><a href="https://www.xiaohongshu.com/explore/6950dab0000000001e0346e0?xsec_token=ABnlAzRDa53wTJ49gij3xpzsOYFekTobRO45wr1SGdoxA=&amp;xsec_source=pc_feed">✅杭州出发，福鼎太姥山2日游</a></div><small>四处旅游一小枝 · 2025-12-28 · 一线天、步行强度、景区接驳</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>武夷山</span><span>12 篇</span></summary>
+      <ol><li value="82"><div><a href="https://www.xiaohongshu.com/explore/6b24ae94000000000d0073a3?xsec_token=AB05trX1rG6nBfiiEpNhqlMG4cHrOYVkOztPtzdPPTWJs=&amp;xsec_source=pc_feed">听我的，武夷山攻略就看这里</a></div><small>桃桃冰 · 2026-12-18 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="83"><div><a href="https://www.xiaohongshu.com/explore/6b14fb74000000000401c8f5?xsec_token=ABPsvCeIL0sap9DPyAxY4iB4GAzfKBFsPuYk6Gw5BpVEo=&amp;xsec_source=pc_feed">武夷山2日游 大门票0元，但免票≠免预约</a></div><small>比希 · 2026-12-06 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="84"><div><a href="https://www.xiaohongshu.com/explore/6b02818d000000002b019eec?xsec_token=ABEaFjH2xHw4if3aZ5I5GbzlbZCiUJK_YDd8D05u2ZJ-Y=&amp;xsec_source=pc_feed">武夷山三天俩晚</a></div><small>姜姜 · 2026-11-22 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="85"><div><a href="https://www.xiaohongshu.com/explore/6aff01c1000000002500b2aa?xsec_token=ABILxs9WxeBse5jldunSShcDy-v3_OhmldkFWd32J9bD4=&amp;xsec_source=pc_feed">北京→福建武夷山→福州7天6晚游略（上）</a></div><small>Learion · 2026-11-19 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="86"><div><a href="https://www.xiaohongshu.com/explore/6ad2d7d5000000000b007588?xsec_token=ABbFa3nq2aL6TCFBUeKiAvdTZ9pk7Svl1DidT2XZJzPwI=&amp;xsec_source=pc_feed">喫茶去｜武夷山3天2晚solotirp攻略🍵</a></div><small>slowtide · 2026-10-17 · 大红袍或茶山步道、武夷宫或宋街、三姑度假区、少爬山安排</small></li><li value="87"><div><a href="https://www.xiaohongshu.com/explore/6ac8bc57000000001803a924?xsec_token=ABYG912TzbbgKHNVMjgYPysUoHx3uEZYprpQVBUqHDWK4=&amp;xsec_source=pc_feed">武夷山2天零暴走✨少爬山懒人版｜只玩核心</a></div><small>栗子🌰 · 2026-10-09 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="88"><div><a href="https://www.xiaohongshu.com/explore/6abb4b0700000000180109b4?xsec_token=AB7BxmXTwJs1LNbPLv9NGJg3npZ41ZVyvMCM4dpLvm-8Y=&amp;xsec_source=pc_feed">武夷山3天2晚🍃｜带3岁娃不爬山！不费妈！</a></div><small>肖肖儿 · 2026-09-29 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="89"><div><a href="https://www.xiaohongshu.com/explore/6ab382110000000018011732?xsec_token=ABa5lSW1Mt5Jb3cexd8VY0COldlNzJLs0mGVh16L6dGeQ=&amp;xsec_source=pc_feed">在武夷山待了3天，内耗被山水一键清空了</a></div><small>时尚旅游·小编日记 · 2026-09-23 · 九曲溪竹筏、大红袍或茶山步道、武夷宫或宋街、一线天或虎啸岩</small></li><li value="90"><div><a href="https://www.xiaohongshu.com/explore/6ab3597a00000000120361e1?xsec_token=ABa5lSW1Mt5Jb3cexd8VY0CHznNnpOE1ZSkGbmIfYgOnU=&amp;xsec_source=pc_feed">武夷山三天两晚：九曲溪竹筏 + 核心山景</a></div><small>ada · 2026-09-23 · 九曲溪竹筏、天游峰、大红袍或茶山步道、武夷宫或宋街、三姑度假区</small></li><li value="91"><div><a href="https://www.xiaohongshu.com/explore/6a6e167d000000002403e353?xsec_token=ABI3ThDLwOMIV0FlHMdIY3LOv7x7beifKQhvpt-DK1KOE=&amp;xsec_source=pc_feed">4天3夜，是武夷山小记，更是老友记👫❤️</a></div><small>雪花牛肉吨吨吨 · 2026-08-01 · 九曲溪竹筏、天游峰、大红袍或茶山步道</small></li><li value="92"><div><a href="https://www.xiaohongshu.com/explore/69fffc07000000003601b83a?xsec_token=ABqQ4NYsdzg18gHjO5GuNgh1xkEx7h-jqmbM83_0h4bz0=&amp;xsec_source=pc_feed">武夷山 | 三天两晚游玩攻略（不爬山版）</a></div><small>Dan_ · 2026-05-10 · 九曲溪竹筏、大红袍或茶山步道、武夷宫或宋街、三姑度假区、少爬山安排</small></li><li value="93"><div><a href="https://www.xiaohongshu.com/explore/69b2938600000000090221e5?xsec_token=ABe_DGxBx7tpzpuZF7qsUm9Qgu47o4Y0YyyLU6mUYECqE=&amp;xsec_source=pc_feed">强推武夷山</a></div><small>晓亮 · 2026-03-12 · 天游峰、大红袍或茶山步道、三姑度假区、一线天或虎啸岩</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>泰宁</span><span>11 篇</span></summary>
+      <ol><li value="94"><div><a href="https://www.xiaohongshu.com/explore/6afaeefe0000000009021709?xsec_token=ABP2s62kcKzMtFO2DrF8fJZ378VvcoOVqCpeQyeCHPMB8=&amp;xsec_source=pc_feed">三明泰宁大金湖❗️❗️❗️</a></div><small>抱不住大海的太阳☀ · 2026-11-16 · 大金湖、甘露岩寺、泰宁古城</small></li><li value="95"><div><a href="https://www.xiaohongshu.com/explore/6ab8b436000000000a027c93?xsec_token=ABVUxpLbtI2GuSRyDiktQw-fQwA8w8Rcdjg3MKQd5vswA=&amp;xsec_source=pc_feed">泰宁的周末一日游</a></div><small>小葱🐈 · 2026-09-27 · 大金湖、泰宁古城、景区间交通</small></li><li value="96"><div><a href="https://www.xiaohongshu.com/explore/6a8c64a1000000003300cfe2?xsec_token=ABn_ew8NtExROTa0YJXJNHAkd8Pawke6eQLTcfVtiP_XY=&amp;xsec_source=pc_feed">三明泰宁，交通劝退但景色很好的小城</a></div><small>最好的风景在廊桥 · 2026-08-24 · 大金湖、甘露岩寺、景区间交通</small></li><li value="97"><div><a href="https://www.xiaohongshu.com/explore/6a8aa4640000000016029afb?xsec_token=ABxopCWuZ4Y5tleE3VMSJ0TdMnrhuEh3EEmCtHGvk6FOQ=&amp;xsec_source=pc_feed">泰宁3天2晚游玩攻略</a></div><small>AJING · 2026-08-23 · 大金湖、甘露岩寺、寨下大峡谷、上清溪、泰宁古城</small></li><li value="98"><div><a href="https://www.xiaohongshu.com/explore/6a898775000000002301219f?xsec_token=ABrBup1wbyo8UnF6qLvBy03UybuZMPvCXBJVEhVKXqFoU=&amp;xsec_source=pc_feed">泰宁两天一夜｜小众城市游</a></div><small>哇欧 · 2026-08-22 · 大金湖、甘露岩寺、寨下大峡谷、九龙潭、上清溪</small></li><li value="99"><div><a href="https://www.xiaohongshu.com/explore/6a83e1ba0000000008012307?xsec_token=ABhISZdH-tSlg7KDltfdFhYnWMzAzkjtyINYS-YMVTzQE=&amp;xsec_source=pc_feed">泰宁大金湖｜悬崖悬寺+丹山碧水</a></div><small>迷恋福建的美 · 2026-08-18 · 大金湖、甘露岩寺、泰宁古城、景区间交通</small></li><li value="100"><div><a href="https://www.xiaohongshu.com/explore/6a72c01700000000280334bb?xsec_token=AB-uuEqrFixpRUfEhYKmAVO_CuuSbnkPXg1kKEXoJVyLU=&amp;xsec_source=pc_feed">📍福建三明 泰宁古城 泰宁大金湖</a></div><small>鱼鱼诺诺 · 2026-08-05 · 大金湖、甘露岩寺、泰宁古城</small></li><li value="101"><div><a href="https://www.xiaohongshu.com/explore/6a59845f000000001101bad3?xsec_token=ABAlAKnQ5HanDlRpXCaKgruKGp50axUZINz8pvHT4CH28=&amp;xsec_source=pc_feed">泰宁上清溪竹筏漂流｜保姆级走心攻略</a></div><small>零碎小土豆 · 2026-07-17 · 上清溪、景区间交通</small></li><li value="102"><div><a href="https://www.xiaohongshu.com/explore/6a3e4d4d0000000017029aad?xsec_token=ABxGt2geG16d08CmPJB9orXKHek10IMIQEG59ETTGbSF4=&amp;xsec_source=pc_feed">省级历史文化名城｜福建·泰宁（篇一）</a></div><small>大红褂子带花边 · 2026-06-26 · 大金湖、甘露岩寺、泰宁古城</small></li><li value="103"><div><a href="https://www.xiaohongshu.com/explore/69d86d6e000000001a02e1f0?xsec_token=ABeueWOSZ3kuRaJi_1Vub3rcxIAss8oo-NrI1xhMp06Ac=&amp;xsec_source=pc_feed">第一次去泰宁｜抄这条！国家地理级水墨丹霞</a></div><small>happying一叶子 · 2026-04-10 · 大金湖、甘露岩寺、寨下大峡谷、九龙潭、上清溪</small></li><li value="104"><div><a href="https://www.xiaohongshu.com/explore/69c61e2e0000000021010ca7?xsec_token=ABi95nbv3gf5tnyFiWiZFz874GOJgPRlRQaCnASrTvFMQ=&amp;xsec_source=pc_feed">超长竹筏漂流！九龙潭人少景美必冲</a></div><small>兜爸和兜兜 · 2026-03-27 · 九龙潭、泰宁古城</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>永定土楼</span><span>10 篇</span></summary>
+      <ol><li value="105"><div><a href="https://www.xiaohongshu.com/explore/6b248c03000000001502629f?xsec_token=AB05trX1rG6nBfiiEpNhqlMKwsn5feDOVKv-jrRzUmIlI=&amp;xsec_source=pc_feed">永定土楼王+云水谣一日游</a></div><small>行者 · 2026-12-18 · 承启楼或高北、登楼、接驳、同时对比南靖</small></li><li value="106"><div><a href="https://www.xiaohongshu.com/explore/6b1629d60000000025039b94?xsec_token=ABPArTLeYTeOYH3Sj6SGVJVL4yVzdScph9FFMZ36Yq5EQ=&amp;xsec_source=pc_feed">土楼王承启楼｜一座楼住下一整个家族</a></div><small>道道人 · 2026-12-07 · 承启楼或高北</small></li><li value="107"><div><a href="https://www.xiaohongshu.com/explore/6b12ad31000000000901c965?xsec_token=ABbsP3wRvX8B70iLliTRdXSJEt_FCA7xN-_72-JcuXB04=&amp;xsec_source=pc_feed">福建龙岩永定土楼，值不值得跑一趟</a></div><small>一天两天别浪费 · 2026-12-04 · 承启楼或高北、洪坑或振成楼、初溪或集庆楼、登楼、同时对比南靖</small></li><li value="108"><div><a href="https://www.xiaohongshu.com/explore/6abf9a960000000015012faf?xsec_token=ABltv9WJ351HmSTbaNkYZBURmWzxPgZKr-SacqPcvOTOk=&amp;xsec_source=pc_feed">永定土楼王子景区</a></div><small>认真生活的每一天 · 2026-10-02 · 承启楼或高北、洪坑或振成楼</small></li><li value="109"><div><a href="https://www.xiaohongshu.com/explore/6a63053a000000001302e5d3?xsec_token=ABlnBkbh548rVz-BwhPZj7eRP34IamozEQlYdFOvfjkAw=&amp;xsec_source=pc_feed">走进承启楼｜《大鱼海棠》原型真的太震撼了</a></div><small>一个爱吃香菜的室内设计 · 2026-07-24 · 承启楼或高北、登楼</small></li><li value="110"><div><a href="https://www.xiaohongshu.com/explore/6a032ce00000000038036874?xsec_token=ABzdBYQd6K629xGMe1hzrSRmiu3MokKRqYdcOLdCVf250=&amp;xsec_source=pc_feed">福建永定土楼一日游攻略</a></div><small>Νέμεσις · 2026-05-12 · 承启楼或高北、洪坑或振成楼、接驳</small></li><li value="111"><div><a href="https://www.xiaohongshu.com/explore/69eaabbd000000002003a5f3?xsec_token=ABdiGKN0qpq4wza_93mMBj9vXOAM6pNaKb31-GBYAlAWM=&amp;xsec_source=pc_feed">福建龙岩永定土楼王和土楼王子避坑攻略</a></div><small>加鲁鲁爱吃鱼 · 2026-04-24 · 承启楼或高北、洪坑或振成楼、初溪或集庆楼、接驳</small></li><li value="112"><div><a href="https://www.xiaohongshu.com/explore/69dca687000000002102f583?xsec_token=ABoJYmuMfFTpCPKn4qHxnA_KIXXM9tBuoN2sB3X4HFDKU=&amp;xsec_source=pc_feed">福州→永定土楼 特种兵一日攻略</a></div><small>小红薯5DEC8A92 · 2026-04-13 · 承启楼或高北、洪坑或振成楼、初溪或集庆楼、登楼、接驳</small></li><li value="113"><div><a href="https://www.xiaohongshu.com/explore/695126a00000000021030505?xsec_token=ABYJ9Sg2SAWMRi5FbICUtFDnNK7zAXdZUeYAPlnFlXZog=&amp;xsec_source=pc_feed">福建土楼一日游攻略😍附拍照指南❗❗</a></div><small>腻腻~ · 2025-12-28 · 承启楼或高北、初溪或集庆楼、登楼、接驳、同时对比南靖</small></li><li value="114"><div><a href="https://www.xiaohongshu.com/explore/69113a2b000000000302f3b9?xsec_token=ABCXvbBSlzCW9asjc-7wvj5bP_4SqGvj9Aud3lyzcw1Z0=&amp;xsec_source=pc_feed">福建土楼——承启楼</a></div><small>小程大王 · 2025-11-10 · 承启楼或高北、登楼、接驳、同时对比南靖</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>长汀</span><span>10 篇</span></summary>
+      <ol><li value="115"><div><a href="https://www.xiaohongshu.com/explore/6afae7e80000000025011b17?xsec_token=ABP2s62kcKzMtFO2DrF8fJZ8RgHkH3hz7K8KLGjE5Xz6E=&amp;xsec_source=pc_feed">长汀美食测评😋36小时8顿的攻略来了❗</a></div><small>多肉呱呱乐🥕 · 2026-11-16 · 济川门或城墙、三元阁或试院、客家小吃</small></li><li value="116"><div><a href="https://www.xiaohongshu.com/explore/6ac4ae3d000000001800768a?xsec_token=ABujOrBkooxFoy_cE5d2-U_kIrfouZRrZ_YipPvmlQy54=&amp;xsec_source=pc_feed">长汀古城避雷贴</a></div><small>羊咩咩 · 2026-10-06 · 济川门或城墙</small></li><li value="117"><div><a href="https://www.xiaohongshu.com/explore/6abfa6b8000000001802d703?xsec_token=ABltv9WJ351HmSTbaNkYZBUa6pnGWpblpIw2mqbGoMmNo=&amp;xsec_source=pc_feed">福建长汀｜千年客家小城，三天两晚慢游攻略</a></div><small>这里是nono · 2026-10-02 · 济川门或城墙、店头街、汀江或夜景、三元阁或试院、八喜楼或大夫第</small></li><li value="118"><div><a href="https://www.xiaohongshu.com/explore/6aba2cdf0000000018017a7b?xsec_token=ABw1e1jnaR4IE0pNpjTgn9bOX9MA7JLTL_b7cZKE6XBjE=&amp;xsec_source=pc_feed">长汀古城吃住行最全攻略来了，码住！！！</a></div><small>袁小贝🍓 · 2026-09-28 · 济川门或城墙、店头街、汀江或夜景、三元阁或试院、八喜楼或大夫第</small></li><li value="119"><div><a href="https://www.xiaohongshu.com/explore/6a8518f80000000027021b4e?xsec_token=AB77Fc_EhEN1r20Or5NW2B6yDzNOQvja-k51kqYWwtMrw=&amp;xsec_source=pc_feed">超顺路的长汀逛吃攻略</a></div><small>麦芽糖视界 · 2026-08-19 · 济川门或城墙、汀江或夜景、三元阁或试院、客家小吃</small></li><li value="120"><div><a href="https://www.xiaohongshu.com/explore/6a8406bf0000000021022446?xsec_token=ABF6ue2t8OJw7LaK0D-xZsNCJ3DojAvF3h_0Rgbo5cxGQ=&amp;xsec_source=pc_feed">长汀不是普通好玩</a></div><small>juny · 2026-08-18</small></li><li value="121"><div><a href="https://www.xiaohongshu.com/explore/6a6dd3830000000033010dd3?xsec_token=ABdOe2hco60LeV_JVBVZn9KZo0jFIIvqxUvLgNW-v1JOE=&amp;xsec_source=pc_feed">长汀古城Citywalk｜不跟风的人文路线攻略‼️</a></div><small>先森不讲李 · 2026-08-01 · 济川门或城墙、店头街、汀江或夜景、三元阁或试院、八喜楼或大夫第</small></li><li value="122"><div><a href="https://www.xiaohongshu.com/explore/6a53612f0000000011005cb2?xsec_token=ABqQ2UP0jGOSPBIiDHkO8LTITdfJxyJ4O_Ug9HkisZWXc=&amp;xsec_source=pc_feed">长汀｜本地人推荐18家爆吃清单请收好‼️</a></div><small>JerryOnTrip 杰瑞旅 · 2026-07-12 · 济川门或城墙、三元阁或试院、客家小吃</small></li><li value="123"><div><a href="https://www.xiaohongshu.com/explore/6995a1fb000000000d00a034?xsec_token=AB5OAC47fQI3Ns-TpfteFC1U6NQrjr57W1uv1tvIY6tp8=&amp;xsec_source=pc_feed">龙岩永定土楼-古田会址-长汀古城一日游</a></div><small>溪柳 · 2026-02-18 · 济川门或城墙、店头街、汀江或夜景、客家小吃</small></li><li value="124"><div><a href="https://www.xiaohongshu.com/explore/697b5583000000002202071a?xsec_token=ABorcpb_QwLOUq4RShRLdXP5LGNYBBDQFsjI_mgraASvg=&amp;xsec_source=pc_feed">福建 长汀自由行丨走过客家千年岁月长河</a></div><small>安影世界📸 · 2026-01-29 · 济川门或城墙、店头街、汀江或夜景、三元阁或试院、八喜楼或大夫第</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>湄洲岛</span><span>11 篇</span></summary>
+      <ol><li value="125"><div><a href="https://www.xiaohongshu.com/explore/6b196994000000000f032c82?xsec_token=AB1r1Rj80UiIEHKPzBYg7aGabhCsJV2Egw_fP9cIRvbu8=&amp;xsec_source=pc_feed">湄洲岛2天1夜旅游攻略2026年秋冬版</a></div><small>莆田本地人阿超 · 2026-12-09 · 妈祖祖庙、鹅尾神石园、莲池或金沙滩、文甲轮渡、岛内交通</small></li><li value="126"><div><a href="https://www.xiaohongshu.com/explore/6ae345a2000000000302d5af?xsec_token=AByAphnasc4wJGXyOp7Fv9fgB9M3H8xs7RVFzlsMiM0tE=&amp;xsec_source=pc_feed">武汉出发带娃三天两晚湄洲岛详细攻略🏝️</a></div><small>小艾阿姨要努力 · 2026-10-29 · 妈祖祖庙、鹅尾神石园、莲池或金沙滩、文甲轮渡、岛内交通</small></li><li value="127"><div><a href="https://www.xiaohongshu.com/explore/6ad9bf5f000000000d00bbfc?xsec_token=ABM6xGsyCNhtQ9O3MQ9dzVfjpKHQbYNwxUqwPEhwWGvQc=&amp;xsec_source=pc_feed">离开湄洲岛戒断中🥲</a></div><small>香芋脆皮💗（见过刘亦菲版） · 2026-10-22 · 鹅尾神石园</small></li><li value="128"><div><a href="https://www.xiaohongshu.com/explore/6ac49335000000000201250c?xsec_token=ABujOrBkooxFoy_cE5d2-U_ir-WsxiGqZK4XjeuGGZsbc=&amp;xsec_source=pc_feed">湄洲岛攻略含地图（不过夜版）</a></div><small>picapicasso · 2026-10-06 · 妈祖祖庙、鹅尾神石园、莲池或金沙滩、文甲轮渡、岛内交通</small></li><li value="129"><div><a href="https://www.xiaohongshu.com/explore/6ac084090000000015011219?xsec_token=ABJy560Hann1IOorBjNVKdvsPCaIOLQ33wfUDlK3MswWg=&amp;xsec_source=pc_feed">湄洲岛很美，但莆田文旅真的不管一管吗？</a></div><small>一露 · 2026-10-03 · 妈祖祖庙、鹅尾神石园、文甲轮渡、岛内交通、海鲜小吃</small></li><li value="130"><div><a href="https://www.xiaohongshu.com/explore/6a92c88a000000001e016e46?xsec_token=ABk7Ttw0kPu-3di4stAbfHQtJn9Uk81vcO7dQM_SeY2h8=&amp;xsec_source=pc_feed">湄洲岛一日游旅行攻略</a></div><small>黎佰南 · 2026-08-29 · 妈祖祖庙、鹅尾神石园、莲池或金沙滩、文甲轮渡、岛内交通</small></li><li value="131"><div><a href="https://www.xiaohongshu.com/explore/6a8ab7b4000000001600a3a7?xsec_token=ABxopCWuZ4Y5tleE3VMSJ0TRagum3deAUoQ_1Vxiq3w9c=&amp;xsec_source=pc_feed">湄洲岛三天两晚碎片🌊</a></div><small>我睡觉的时候不困 · 2026-08-23</small></li><li value="132"><div><a href="https://www.xiaohongshu.com/explore/6a7d30870000000024025505?xsec_token=ABD0hREX67LQH1JHNneH8qUDIhrDTwKy7h-IRQRClg3Yw=&amp;xsec_source=pc_feed">莆田湄洲岛｜两天一夜逛吃攻略｜vlog</a></div><small>黑嘉伦 · 2026-08-13 · 鹅尾神石园</small></li><li value="133"><div><a href="https://www.xiaohongshu.com/explore/69f617af0000000038020901?xsec_token=ABDPLzPPLKOHEsDnyhhy0TD81tupQu6d1aVEPFy2K4Jno=&amp;xsec_source=pc_feed">平潭岛和湄洲岛的旅游感受</a></div><small>冰的可乐饼 · 2026-05-02 · 岛内交通、海鲜小吃</small></li><li value="134"><div><a href="https://www.xiaohongshu.com/explore/699b1eea000000000b009f0a?xsec_token=ABBKSATVlRWlG49xyFjGWYB7LVZaP7HVRrcRC2zoO-oys=&amp;xsec_source=pc_feed">莆田湄洲岛一日游攻略|不会骑电动坐公交版</a></div><small>欧蕾酱 · 2026-02-22 · 妈祖祖庙、鹅尾神石园、文甲轮渡、岛内交通</small></li><li value="135"><div><a href="https://www.xiaohongshu.com/explore/696672c0000000000a033b4a?xsec_token=ABN8fYFjsm6ztFbEyIWet8FmsH1Wo-B5bJUVZDAGPWhVQ=&amp;xsec_source=pc_feed">一个人莆田湄洲岛三天两晚450</a></div><small>87 · 2026-01-14 · 岛内交通</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>连城冠豸山</span><span>6 篇</span></summary>
+      <ol><li value="136"><div><a href="https://www.xiaohongshu.com/explore/6afb2d0e000000002a02dd4c?xsec_token=AB9qy39pllQmnWRs5Nu79QbRs-_b7qgqn-SWQ_0P8W5CA=&amp;xsec_source=pc_feed">冠豸山a线攻略！带父母版，可冲！</a></div><small>吴小花花花花 · 2026-11-17 · 冠豸山主峰、石门湖、景交车或索道、徒步路线或强度</small></li><li value="137"><div><a href="https://www.xiaohongshu.com/explore/6ac229840000000014002662?xsec_token=ABkYghwBXzR85PECZGIOUOjpx31iJVVBNumRbACfTAvb0=&amp;xsec_source=pc_feed">冠豸山我强推B线！否则根本不值得❗️❗️</a></div><small>阿磊日记 · 2026-10-04 · 冠豸山主峰、石门湖、竹安寨或九龙湖、景交车或索道、徒步路线或强度</small></li><li value="138"><div><a href="https://www.xiaohongshu.com/explore/6aa7b9340000000011037976?xsec_token=ABaePqmIx9tNnhT-zHKu6XE5o3ySYQpYovMA2ZGMpXqyo=&amp;xsec_source=pc_feed">连城 冠豸山 3天2夜</a></div><small>向阳🔆 · 2026-09-14 · 冠豸山主峰、石门湖、景交车或索道</small></li><li value="139"><div><a href="https://www.xiaohongshu.com/explore/6a7dbb7300000000210209c6?xsec_token=ABD0hREX67LQH1JHNneH8qUIsZCh0VgBI38HbYfgwoGeU=&amp;xsec_source=pc_feed">冠豸山，爬完才知道怎么读的山</a></div><small>土豆脑袋会长草🌿 · 2026-08-13 · 冠豸山主峰、石门湖、竹安寨或九龙湖、景交车或索道</small></li><li value="140"><div><a href="https://www.xiaohongshu.com/explore/6a4a71450000000017029533?xsec_token=ABmVQkDkvcHVfHha34VcRgA-iCtaOOqw8xgZYIf6K0Ny4=&amp;xsec_source=pc_feed">冠豸山 值得一游</a></div><small>张贵知 · 2026-07-05 · 冠豸山主峰、竹安寨或九龙湖、景交车或索道</small></li><li value="141"><div><a href="https://www.xiaohongshu.com/explore/699837ad000000000a03ed00?xsec_token=ABnPicHujdOXN2GI9ht7cvE35GtnlB_TfQrDRxqQQluy4=&amp;xsec_source=pc_feed">别来冠豸山（26.2.20）</a></div><small>Passzoe · 2026-02-20 · 冠豸山主峰</small></li></ol>
+    </details>
+<details class="note-group">
+      <summary><span>屏南</span><span>6 篇</span></summary>
+      <ol><li value="142"><div><a href="https://www.xiaohongshu.com/explore/6b238346000000002503814e?xsec_token=ABQQCVwvQcZjhCZZDDHQC_TGXsI-ome03OcT3RSvQQXKU=&amp;xsec_source=pc_feed">求别火！屏南廊桥之乡人少到不想分享🌿</a></div><small>点滴逛古村 · 2026-12-18 · 龙潭村、白水洋、鸳鸯溪、古村自驾、古村住宿或咖啡</small></li><li value="143"><div><a href="https://www.xiaohongshu.com/explore/6b080f23000000002b033ced?xsec_token=ABT7NnpJemsH-tIMqd8cBpBELcfI_PycERIj6rceRLCCI=&amp;xsec_source=pc_feed">屏南赏柿+鸳鸯溪徒步2天1夜自驾攻略🚗</a></div><small>番薯爱上奶茶 · 2026-11-26 · 龙潭村、白水洋、鸳鸯溪、古村自驾、古村住宿或咖啡</small></li><li value="144"><div><a href="https://www.xiaohongshu.com/explore/6ae9338d000000000e025e53?xsec_token=ABSZzMQP-Tyi9xhYw22wG_IIBLtP8EyjBkP7gzn5r_XfQ=&amp;xsec_source=pc_feed">天然调色盘🎨｜福建白水洋鸳鸯溪一日游</a></div><small>来一个马卡龙吗💫 · 2026-11-03 · 白水洋、鸳鸯溪</small></li><li value="145"><div><a href="https://www.xiaohongshu.com/explore/6ae814310000000026024b4a?xsec_token=AB1zDWk9zoIyFV0roCWp3qdE3prapazwkumROPBDxysBA=&amp;xsec_source=pc_feed">屏南三个村怎么选？看完这篇少排1.5小时队</a></div><small>Daylin · 2026-11-02 · 龙潭村、四坪村、古村自驾、古村住宿或咖啡</small></li><li value="146"><div><a href="https://www.xiaohongshu.com/explore/6a66e555000000001f01c046?xsec_token=ABYqthTBX7HeCeAD8vRJ0alt4CyK_BpVa8uuzzrzdj3sE=&amp;xsec_source=pc_feed">福州出发｜白水洋+鸳鸯溪两天一夜</a></div><small>找到我了么 · 2026-07-27 · 白水洋、鸳鸯溪、古村自驾</small></li><li value="147"><div><a href="https://www.xiaohongshu.com/explore/6a58c29f0000000010026ed9?xsec_token=AB0fUKhAdj_p8BodAf0Y4phJ_fvzdljCQU8uG2H6XZMn0=&amp;xsec_source=pc_feed">别只知道漂流！福建白水洋才是玩水天花板</a></div><small>摆烂摄手JUN · 2026-07-16 · 白水洋、鸳鸯溪</small></li></ol>
+    </details></div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">调研更新于 <time datetime="2026-12-18">2026 年 12 月 18 日</time> · <a href="#top">返回页首</a></div></footer>
+<script>
+const queryInput = document.querySelector('#note-query');
+const status = document.querySelector('#match-status');
+const noteGroups = [...document.querySelectorAll('.note-group')].map((element) => ({
+  element,
+  heading: element.querySelector('summary').textContent.toLowerCase(),
+  notes: [...element.querySelectorAll('li')],
+  wasOpen: false
+}));
+let filtering = false;
+document.querySelector('#notes-controls').hidden = false;
+queryInput.addEventListener('input', () => {
+  const terms = queryInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const active = terms.length > 0;
+  let count = 0;
+  for (const group of noteGroups) {
+    if (active && !filtering) group.wasOpen = group.element.open;
+    let visible = 0;
+    for (const note of group.notes) {
+      const context = group.heading + ' ' + note.textContent.toLowerCase();
+      note.hidden = !terms.every((term) => context.includes(term));
+      if (!note.hidden) visible++;
+    }
+    group.element.hidden = visible === 0;
+    if (active) group.element.open = visible > 0;
+    else if (filtering) group.element.open = group.wasOpen;
+    count += visible;
+  }
+  status.textContent = active ? '找到 ' + count + ' 篇' : count + ' 篇';
+  filtering = active;
+});
+</script>
+</body>
+</html>
