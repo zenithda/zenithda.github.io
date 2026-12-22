@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112f3b">
+  <meta name="description" content="漳州自驾避雷清单。核对初溪停车和余庆楼、海门岛海鲜、古城停车及下洋小吃，附小红书原帖。">
+  <title>漳州自驾避雷清单｜Zenithda</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #16323f;
+      --muted: #4c6874;
+      --line: #d9e4e7;
+      --teal: #087276;
+      --paper: #f4f8fa;
+      --surface: #fff;
+      --navy: #112f3b;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    h1, h2, p { margin: 0; }
+    a { color: var(--teal); text-underline-offset: .21em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #c67231; outline-offset: 3px; }
+    .wrap { width: min(760px, 100% - 32px); margin-inline: auto; }
+    .masthead { padding-block: 18px clamp(24px, 5vw, 40px); color: #fff; background: var(--navy); }
+    .masthead nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 20px; }
+    .masthead a { color: #c9e7e8; font-size: .88rem; padding-block: 4px; }
+    h1 { font-size: clamp(2rem, 5.5vw, 3.15rem); letter-spacing: -.045em; line-height: 1.18; }
+    .masthead p { margin-top: 12px; color: #e0eef1; font-size: .94rem; max-width: 49ch; }
+    .progress { margin-top: 18px; display: flex; align-items: center; gap: 12px; color: #e0eef1; font-size: .87rem; }
+    .progress[hidden] { display: none; }
+    progress { width: min(165px, 42vw); height: 10px; accent-color: #56c4b7; }
+    main { display: grid; gap: 15px; padding-block: 20px 32px; }
+    .card { padding: clamp(14px, 3.5vw, 22px); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    h2 { font-size: clamp(1.1rem, 3vw, 1.3rem); line-height: 1.3; }
+    .items { list-style: none; padding: 0; margin: 9px 0 0; }
+    .items li + li { border-top: 1px solid var(--line); }
+    label { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 11px; min-height: 44px; padding-block: 9px; cursor: pointer; }
+    input { accent-color: var(--teal); width: 19px; height: 19px; margin: 4px 0 0; }
+    label small { display: block; margin-top: 1px; color: var(--muted); font-size: .86rem; }
+    .sources { display: flex; flex-wrap: wrap; gap: 3px 14px; margin-top: 7px; font-size: .84rem; }
+    .method { color: var(--muted); font-size: .83rem; padding-inline: 2px; }
+    @media print {
+      body { color: black; background: white; }
+      .wrap { width: 100%; }
+      .masthead { padding: 0; color: black; background: white; }
+      .masthead p { color: var(--muted); }
+      .masthead nav, .progress { display: none; }
+      main { gap: 7px; }
+      .card { break-inside: avoid; padding: 9px 12px; }
+      label { min-height: 0; padding-block: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <nav aria-label="站点导航">
+        <a href="../../#investigation">返回首页目录</a>
+        <a href="../">福建高铁旅行指南</a>
+      </nav>
+      <h1>漳州自驾避雷清单</h1>
+      <p>初溪土楼和海门岛都值得留。出发前先确认进村停车、余庆楼房型和七号餐厅菜单。</p>
+      <div class="progress" id="progress-box" hidden>
+        <progress id="progress" aria-label="清单完成进度" value="0"></progress>
+        <output id="progress-label" aria-live="polite"></output>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="card" aria-labelledby="chuxi">
+      <h2 id="chuxi">初溪土楼与余庆楼</h2>
+      <ul class="items">
+        <li><label><input type="checkbox" id="chuxi-arrival"><span>上午先按停初溪游客中心来排。<small>旧帖说的进村放行时间有出入。先请客栈发当天的停车定位、接驳方式及过夜停车指引。假日有游客在停车场堵约两小时，非高峰也有顺畅记录。</small></span></label></li>
+        <li><label><input type="checkbox" id="chuxi-room"><span>确认余庆楼房间的制热、独卫、热水和留晚饭。<small>木楼梯和门窗隔音弱，轻眠可问有没有远离楼梯的房。临溪小路不便拖箱，进村带一晚的小包。</small></span></label></li>
+      </ul>
+      <p class="sources">
+        <a href="https://www.xiaohongshu.com/search_result/6996e16f0000000009038a7a?xsec_token=ABUl8UflK6Y_gB3zmXCYVoSeFz7zdSs26MQiJFT7j8p9g=&amp;xsec_source=">堵车记录</a>
+        <a href="https://www.xiaohongshu.com/search_result/6ab3c78c000000001b021ba2?xsec_token=ABa5lSW1Mt5Jb3cexd8VY0CGTuM7bshUM7hviUQ6gI5Gc=&amp;xsec_source=">自驾实测</a>
+        <a href="https://www.xiaohongshu.com/search_result/68e29dda0000000007023851?xsec_token=AB1xqdX2y5MpjRIRxG5EIn5ezHph8HdfK6hMsCo1iGSac=&amp;xsec_source=">余庆楼入住</a>
+        <a href="https://www.xiaohongshu.com/search_result/6936993c000000001e015991?xsec_token=AB_qwtj5piy5-W6-xK5YeJgyjd71rGmEkzfFW6L3wSRi4=&amp;xsec_source=">冬季入住</a>
+      </p>
+    </section>
+    <section class="card" aria-labelledby="haimen">
+      <h2 id="haimen">海门岛海鲜午餐</h2>
+      <ul class="items">
+        <li><label><input type="checkbox" id="haimen-menu"><span>订七号餐厅前，确认套餐菜品、人数和总价。<small>问能否换菜，另点海鲜按斤还是按只。实吃反馈有满意鲜度和份量的，也有虾蒸偏老、套餐选择少的。</small></span></label></li>
+        <li><label><input type="checkbox" id="haimen-fallback"><span>七号客满时，先比较能确认菜品和报价的备选。<small>海门第一家另有食客反映份量、鲜度或服务不及预期，可以看过当天菜单再决定。</small></span></label></li>
+      </ul>
+      <p class="sources">
+        <a href="https://www.xiaohongshu.com/search_result/6aed4ea4000000002a00d019?xsec_token=ABsFNsikMaMo5mA5HRT20G2m60SBJi0SRvDjptaSkQ5Xs=&amp;xsec_source=">七号实吃</a>
+        <a href="https://www.xiaohongshu.com/search_result/64e2e347000000001700d684?xsec_token=ABIhq1A3moBWOGSxrsDvu8bL9vSgjon-YB67rz-WHOz0c=&amp;xsec_source=">七号旧帖负评</a>
+        <a href="https://www.xiaohongshu.com/search_result/67ad650c0000000029027c59?xsec_token=ABWk5ppsLPjVJE6wz9C60nSdsMixyCRxTDomQvIoNN_-Q=&amp;xsec_source=">海门第一家负评</a>
+      </p>
+    </section>
+    <section class="card" aria-labelledby="city">
+      <h2 id="city">漳州古城停车与小吃</h2>
+      <ul class="items">
+        <li><label><input type="checkbox" id="city-parking"><span>先确认酒店过夜车位，备选西桥中心小学地下停车场。<small>活动期间有笔记记录古城西、北入口排队。停稳后步行逛古城。</small></span></label></li>
+        <li><label><input type="checkbox" id="city-duck"><span>把林根花姜母鸭列为可选。<small>漳州古城两篇实吃负评分别提到份量和鸭肉偏柴。当天可换阿芳卤面或建国蚵煎。</small></span></label></li>
+        <li><label><input type="checkbox" id="city-breakfast"><span>返程日给早餐留备选。<small>圆圈松跃生烫有人在非饭点也遇到队伍。赶动车时，看到排队就吃酒店附近早餐。</small></span></label></li>
+      </ul>
+      <p class="sources">
+        <a href="https://www.xiaohongshu.com/explore/6b229aed0000000012038896?xsec_token=ABLp8CraXeofZBzXfsrHQzWQUwZkqQ-fqc6gWiWyU7hLk=&amp;xsec_source=pc_feed">古城高峰停车</a>
+        <a href="https://fjjj.fjsen.com/2024-03/01/content_31531304.htm">漳州交警停车清单</a>
+        <a href="https://www.xiaohongshu.com/search_result/69f61066000000001a036e29?xsec_token=ABDPLzPPLKOHEsDnyhhy0TDxTztch6QUCrQhkC8BqeqlY=&amp;xsec_source=">姜母鸭份量反馈</a>
+        <a href="https://www.xiaohongshu.com/search_result/6a774e28000000002403dabf?xsec_token=ABKuYBFTGiICy1ygolceaAnyOgvSF1WMn-zzNvWJhiqbk=&amp;xsec_source=">姜母鸭口味反馈</a>
+        <a href="https://www.xiaohongshu.com/search_result/69db706300000000210122d4?xsec_token=ABThp9CFc_gjMW5XNbZ0qoqsN3sBErBFX_SGfgKC3oYwg=&amp;xsec_source=">生烫排队记录</a>
+      </p>
+    </section>
+    <section class="card" aria-labelledby="nearby">
+      <h2 id="nearby">下洋、埭美与石码</h2>
+      <ul class="items">
+        <li><label><input type="checkbox" id="xiayang-park"><span>下洋吃牛肉丸停正规车位，留阿古作备选。<small>林记有食客反馈门前停车和服务体验欠佳。店里忙就换阿古牛肉丸。</small></span></label></li>
+        <li><label><input type="checkbox" id="daimei-shima"><span>埭美停车看标牌，雨天改石码时买饮品先问价。<small>不同埭美停车点有免费、收费两种经验。石码有游客反馈未先问价的果汁超预算。</small></span></label></li>
+      </ul>
+      <p class="sources">
+        <a href="https://www.xiaohongshu.com/search_result/6a4a5b9a0000000011017833?xsec_token=ABmVQkDkvcHVfHha34VcRgA2S185Xhx9QE-m8O9uUM3jc=&amp;xsec_source=">下洋林记停车</a>
+        <a href="https://www.xiaohongshu.com/explore/690f32dd000000000702278f?xsec_token=AB1vsCOGBoff-uFJYq47NmDmiPHsr_owB1Q549-YFyROE=&amp;xsec_source=pc_feed">石码小吃实测</a>
+      </p>
+    </section>
+    <p class="method">本轮在国内版小红书读了笔记正文，第一轮去重纳入 67 篇，随后按指定店名补查。原帖记录个人体验，营业、收费和停车按当天答复与现场标牌为准。部分原帖需要登录。</p>
+  </main>
+  <script>
+    const checks = [...document.querySelectorAll('.items input[type="checkbox"]')];
+    const progress = document.getElementById('progress');
+    const caption = document.getElementById('progress-label');
+    const storageKey = 'zhangzhou-checklist:v1';
+
+    function updateProgress() {
+      const done = checks.filter(box => box.checked).map(box => box.id);
+      progress.value = done.length;
+      caption.textContent = '已勾选 ' + done.length + ' / ' + checks.length + ' 项';
+      return done;
+    }
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
+      if (Array.isArray(saved)) {
+        for (const box of checks) box.checked = saved.includes(box.id);
+      }
+    } catch {}
+
+    progress.max = checks.length;
+    updateProgress();
+    document.getElementById('progress-box').hidden = false;
+    for (const box of checks) {
+      box.addEventListener('change', () => {
+        const done = updateProgress();
+        try { localStorage.setItem(storageKey, JSON.stringify(done)); } catch {}
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,12 +1,24 @@
 {
   "title": "Zenithda · 页面目录",
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "investigation",
       "name": "investigation",
       "description": "调研、比较与研究记录",
       "items": [
+        {
+          "id": "zhangzhou-checklist",
+          "title": "漳州自驾避雷清单",
+          "description": "出发前逐项核对初溪进村、余庆楼住宿、海门岛海鲜和古城停车，参考 67 篇小红书笔记正文。",
+          "url": "https://zenithda.github.io/fujian-travel/zhangzhou-checklist/",
+          "date": "2026-12-22",
+          "tags": [
+            "漳州自驾",
+            "避雷清单",
+            "小红书调研"
+          ]
+        },
         {
           "id": "fujian-travel",
           "title": "福建高铁旅行指南",
