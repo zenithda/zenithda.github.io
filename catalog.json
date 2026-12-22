@@ -9,15 +9,17 @@
       "items": [
         {
           "id": "zhangzhou-checklist",
-          "title": "漳州自驾避雷清单",
-          "description": "出发前逐项核对初溪进村、余庆楼住宿、海门岛海鲜和古城停车，参考 67 篇小红书笔记正文。",
+          "title": "漳州自驾旅行指南",
+          "description": "五天四晚路线，逛漳州古城、埭美和海门岛，住一晚初溪土楼。附分日地图、美食、停车与小红书原帖。",
           "url": "https://zenithda.github.io/fujian-travel/zhangzhou-checklist/",
           "date": "2026-12-22",
           "tags": [
+            "福建旅行",
             "漳州自驾",
-            "避雷清单",
-            "小红书调研"
-          ]
+            "五天四晚"
+          ],
+          "kind": "旅行指南",
+          "read_label": "查看指南"
         },
         {
           "id": "fujian-travel",
