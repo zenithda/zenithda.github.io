@@ -145,6 +145,17 @@
     .notes li + li { margin-top: 4px; }
     .notes small { color: var(--muted); font-size: .85em; }
     .notes small::before { content: " · "; }
+    .food-guide { margin-top: 32px; }
+    .food-guide > header > p { margin-top: 8px; color: var(--muted); }
+    .food-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; }
+    .food-group { margin-top: 22px; }
+    .food-group h3 { margin-bottom: 11px; }
+    .food-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+    .food-card { padding: clamp(13px, 2vw, 18px); }
+    .food-card h4 { margin-bottom: 5px; }
+    .food-card p { font-size: .92rem; }
+    .food-card .refs { font-size: .83rem; }
+    .food-note { color: var(--muted); font-size: .85rem; margin-block: 9px 12px; }
     .method { margin-block: 24px 35px; color: var(--muted); font-size: .85rem; }
     .method summary { cursor: pointer; color: var(--teal-dark); font-weight: 700; }
     .method p { margin-top: 7px; }
@@ -156,7 +167,7 @@
     #itinerary-heading { margin-bottom: 14px; }
 
     @media (max-width: 620px) {
-      .daily { grid-template-columns: 1fr; gap: 12px; }
+      .daily, .food-grid { grid-template-columns: 1fr; gap: 12px; }
       .map-toolbar button { min-height: 44px; }
       .place-label { font-size: 35px; stroke-width: 5; }
       .place-label.full { display: none; }
@@ -171,7 +182,7 @@
       .masthead { background: white; color: black; }
       .masthead .container { padding-block: 0 12px; }
       .masthead .travel-dates, .masthead p:last-child { color: var(--ink); }
-      .day-nav, .map-toolbar { display: none; }
+      .day-nav, .map-toolbar, .food-nav { display: none; }
       .map-card, .day-card { break-inside: avoid; }
       .map-card { margin-block: 10px 18px; }
     }
@@ -183,6 +194,7 @@
       <nav class="site-links" aria-label="站点导航">
         <a href="../../#investigation">首页目录</a>
         <a href="../">福建高铁旅行指南</a>
+        <a href="#food-guide">美食与店铺</a>
       </nav>
       <p class="travel-dates">五天四晚 · 漳州站取还车</p>
       <h1>漳州自驾旅行指南</h1>
@@ -661,8 +673,8 @@
             <section>
               <h4>吃什么</h4>
               <ul>
-                <li><strong>下午或晚餐</strong>　阿芳卤面古城店，或建国蚵煎蚵面。</li>
-                <li><strong>沿街小吃</strong>　孙氏麻糍，边走边吃。</li>
+                <li><strong>下午或晚餐</strong>　就近在<a href="#food-lumian">阿芳卤面古城店</a>点基础碗加炸肉，或去<a href="#food-oyster">建国蚵煎蚵面</a>，两人分一份蚵煎配蚵线面。</li>
+                <li><strong>沿街小吃</strong>　买一个<a href="#food-mochi">孙氏麻糍</a>现吃。还有胃口可分一碗<a href="#food-desserts">四果汤</a>。</li>
               </ul>
             </section>
           </div>
@@ -697,9 +709,9 @@
             <section>
               <h4>吃什么</h4>
               <ul>
-                <li><strong>早餐</strong>　锅边糊或少量石码五香，给午饭留胃口。</li>
-                <li><strong>海鲜午餐</strong>　清蒸当日鲜鱼、白灼海虾或蟹、海门紫菜饭，再加一份热汤。多人可以加粉丝蒸虾排。订桌时问清菜单、总价、份量、能否换菜，以及另点海鲜按斤还是按只。</li>
-                <li><strong>晚餐</strong>　回古城吃太古桥豆花粉丝。</li>
+                <li><strong>早餐</strong>　古城吃点锅边糊。如果上午改去石码，在<a href="#food-shima">顺德五香卤面或新行头</a>分一条现炸五香，给午饭留胃口。</li>
+                <li><strong>海鲜午餐</strong>　<a href="#food-haimen">海门岛七号餐厅</a>点清蒸当日鲜鱼、海虾或蟹、紫菜饭和一份热汤。多人可以加粉丝蒸虾排，订桌时先问菜单、份量、总价和额外海鲜的计价方式。</li>
+                <li><strong>晚餐</strong>　回漳州吃<a href="#food-douhua">东华豆花粉丝</a>，加卤笋和豆干。营业时间不合适就换丽琴或阿君。</li>
               </ul>
             </section>
           </div>
@@ -738,8 +750,8 @@
             <section>
               <h4>吃什么</h4>
               <ul>
-                <li><strong>午餐</strong>　留在村里吃客家家常菜。</li>
-                <li><strong>晚餐</strong>　请余庆楼提前留饭，问当天有没有酿豆腐、炒笋和土鸡汤。</li>
+                <li><strong>午餐</strong>　留在初溪村里吃小份客家家常菜，省下中午来回下洋的时间。</li>
+                <li><strong>晚餐</strong>　请<a href="#food-chuxi">余庆楼客栈</a>提前留饭，问当天有没有客家鸡、酿豆腐、炒笋或土鸡汤。</li>
               </ul>
             </section>
           </div>
@@ -777,8 +789,8 @@
             <section>
               <h4>吃什么</h4>
               <ul>
-                <li><strong>早午餐</strong>　下洋林记牛肉丸配老鼠粄，忙时可换阿古牛肉丸。</li>
-                <li><strong>晚餐</strong>　回古城补吃卤面、蚵仔煎，想吃姜母鸭也可试林根花。食客对林根花份量与鸭肉口感评价不一。</li>
+                <li><strong>早午餐</strong>　<a href="#food-chuxi">下洋林记牛肉丸</a>点肉丸汤配干拌老鼠粄。想吃清汤鲜牛肉或百叶，可换阿古牛肉丸。</li>
+                <li><strong>晚餐</strong>　回市区吃<a href="#food-paodang">老炮楼大排档</a>，点油酥鸡和白蛤豆腐汤。想吃海鲜粥就去<a href="#food-seafood-city">蚝伯</a>。若赶木偶戏开场，可就近吃卤面或炖罐。</li>
               </ul>
             </section>
           </div>
@@ -815,7 +827,7 @@
             <section>
               <h4>吃什么</h4>
               <ul>
-                <li><strong>早餐</strong>　圆圈松跃生烫。赶车又遇到排队，就吃酒店附近的锅边糊或卤面。</li>
+                <li><strong>早餐</strong>　首选<a href="#food-guobian">青年路锅边糊</a>，排队就换悦港或酒店附近早餐。时间宽裕、想吃现烫的肉圆和拌面线，再去<a href="#food-shengtang">圆圈松跃生烫</a>。</li>
                 <li><strong>午餐</strong>　若还车时间早，在漳州站或机场简餐。</li>
               </ul>
             </section>
@@ -834,6 +846,149 @@
           </section>
         </article>
       </div>
+    </section>
+
+    <section class="food-guide" id="food-guide" aria-labelledby="food-guide-heading">
+      <header>
+        <h2 id="food-guide-heading">漳州美食与推荐店铺</h2>
+        <p>按想吃的菜找店。古城适合分几顿吃小份，海门岛和初溪各留一顿完整的正餐。</p>
+        <nav class="food-nav" aria-label="美食分类">
+          <a href="#food-city">古城早餐与小吃</a>
+          <a href="#food-meals">正餐与自驾沿途</a>
+          <a href="#food-counties">县域特色</a>
+        </nav>
+      </header>
+
+      <section class="food-group" id="food-city" aria-labelledby="food-city-heading">
+        <h3 id="food-city-heading">古城早餐与小吃</h3>
+        <div class="food-grid">
+          <article class="day-card food-card" id="food-lumian">
+            <h4>漳州卤面</h4>
+            <p><strong>阿蛤正宗洋老洲卤面（和平里小区店）</strong>适合早上去，可点黄花菜、肉粿或炸肉。住古城想就近吃，选<strong>阿芳卤面古城店</strong>，先点基础碗，再加一两样料。食客对面条软硬和加料价格评价不一。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6a7d5ecf000000003301afa6?xsec_token=ABD0hREX67LQH1JHNneH8qUKK626rUKLRMir0vbMQqNLM=&amp;xsec_source=pc_feed">阿蛤实吃</a><a href="https://www.xiaohongshu.com/explore/69d08032000000001a02a39f?xsec_token=AB0Ex_0iUb4eTyheK5DWAf6ZvCAOzleLU-03rRZmq-KeQ=&amp;xsec_source=pc_feed">阿芳加料参考</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-guobian">
+            <h4>锅边糊</h4>
+            <p>首选<strong>老字号青年路锅边糊</strong>，备选<strong>悦港锅边糊</strong>。清汤米浆片配油条和豆干或粉肉，爱吃内脏可以加卤大肠。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6a3934bb00000000070208d8?xsec_token=ABxsIxxchTyzAvNrq8NsZb8hOj48Fvoj3qGfMQeF4qkEY=&amp;xsec_source=pc_feed">青年路实吃</a><a href="https://www.xiaohongshu.com/explore/6adc894a000000002a01eb35?xsec_token=ABj7wGOpK0ctwfi0GY73Z5iAA8yIYJsJKTUWB5WKttyuQ=&amp;xsec_source=pc_feed">悦港实吃</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-douhua">
+            <h4>咸豆花粉丝</h4>
+            <p>首选<strong>东华豆花（漳州店）</strong>，备选<strong>丽琴豆花粉丝</strong>、<strong>阿君豆花</strong>。咸豆花加粉丝，配卤笋、鸭血或大肠。想清爽一点就只加卤笋和豆干。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/69c67640000000001a0265c8?xsec_token=ABi95nbv3gf5tnyFiWiZFz80xSXpOy3HYnO4NTim4mmbI=&amp;xsec_source=pc_feed">东华实吃</a><a href="https://szb.mnw.cn/html/2013-07/03/content_4167911.htm">三家老店资料</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-ban-mian">
+            <h4>干拌面与豆干面</h4>
+            <p><strong>苍园干拌面</strong>可点花生酱拌面配醋肉，<strong>松树干拌面</strong>可加一两样卤料。想尝凉拌的选<strong>公园和尚豆干面</strong>，酸甜酱汁的块状凉面适合分着尝。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6adc894a000000002a01eb35?xsec_token=ABj7wGOpK0ctwfi0GY73Z5iAA8yIYJsJKTUWB5WKttyuQ=&amp;xsec_source=pc_feed">苍园实吃</a><a href="https://www.xiaohongshu.com/explore/6ae9a60b000000000e026fbf?xsec_token=ABSZzMQP-Tyi9xhYw22W_G_IFIyS3AkeAmvV9OlDlegrjI=&amp;xsec_source=pc_feed">和尚豆干面实测</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-shengtang">
+            <h4>清汤生烫与沙茶面</h4>
+            <p>清汤选<strong>圆圈松跃生烫</strong>，可点肉圆和豆腐，配拌面线。浓一点的沙茶选<strong>海能生烫沙茶面</strong>或<strong>佳芗沙茶面</strong>，海能可加肉筋。圆圈适合时间宽裕时吃。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6b28f079000000001600be2b?xsec_token=ABRodcbBXX3ylCULcl2HeinL2ZFjTWMNvKbayutv7Nnjc=&amp;xsec_source=pc_feed">清汤与沙茶对吃</a><a href="https://www.xiaohongshu.com/search_result/69db706300000000210122d4?xsec_token=ABThp9CFc_gjMW5XNbZ0qoqsN3sBErBFX_SGfgKC3oYwg=&amp;xsec_source=">圆圈排队观察</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-oyster">
+            <h4>蚵仔煎与蚵线面</h4>
+            <p>市区选<strong>建国蚵煎蚵面</strong>，去石码可试<strong>红树林海蛎煎</strong>。建国可以两人分一份蚵煎和一碗蚵线面，刚出锅时更容易吃到脆边。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6b100fc7000000002900d06c?xsec_token=AB_4mjHhZIz_G8bNg5SD-HT_ojoTKz-fDPUId3F_pLHIg=&amp;xsec_source=pc_feed">建国实吃</a><a href="https://www.xiaohongshu.com/explore/6ae74ea7000000000f025fc9?xsec_token=ABs2OBkNnzQN-bsRtO24eJFTaqmzlrQVzQd8UkUs48xQM=&amp;xsec_source=pc_feed">不同体验</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-rice-cakes">
+            <h4>三角粿与面煎粿</h4>
+            <p><strong>老国三角粿</strong>可以点一块三角粿和一串里脊。面煎粿去<strong>老康祖传面煎粿</strong>或<strong>晓文三角饼店</strong>，甜口试花生芝麻，咸口试鲜肉。另有<strong>阿国面煎粿</strong>，搜店时留意完整店名。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6ac44ade000000000a0258e3?xsec_token=ABujOrBkooxFoy_cE5d2-U_jsjU2umbf96SBQhFML_2M8=&amp;xsec_source=pc_feed">两类小吃实吃</a><a href="https://www.mnw.cn/news/zz/3088326.html">芗城美食资料</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-zongzi">
+            <h4>烧肉粽与灌蛋</h4>
+            <p>肉粽选<strong>曾明记肉粽</strong>或<strong>府埕老牌肉粽</strong>，先买小份。曾明记偏咸鲜，有食客觉得米偏湿软。想喝热汤时去<strong>鹭嫂灌蛋</strong>，尝蛋里灌肉馅的做法。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6a7d5ecf000000003301afa6?xsec_token=ABD0hREX67LQH1JHNneH8qUKK626rUKLRMir0vbMQqNLM=&amp;xsec_source=pc_feed">肉粽实吃</a><a href="https://www.xiaohongshu.com/explore/69c67640000000001a0265c8?xsec_token=ABi95nbv3gf5tnyFiWiZFz80xSXpOy3HYnO4NTim4mmbI=&amp;xsec_source=pc_feed">灌蛋实吃</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-mochi">
+            <h4>麻糍</h4>
+            <p>首选<strong>孙氏麻糍</strong>，备选<strong>麻糍顺</strong>。孙氏先试绿豆馅裹黄豆粉，喜欢芋泥再加一个。现包现吃，能尝到软糯的皮和酥脆的馅。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6ac44ade000000000a0258e3?xsec_token=ABujOrBkooxFoy_cE5d2-U_jsjU2umbf96SBQhFML_2M8=&amp;xsec_source=pc_feed">两家麻糍实吃</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-desserts">
+            <h4>四果汤与连子圆</h4>
+            <p>四果汤选<strong>原公园后门四果汤</strong>或<strong>小洪四果汤</strong>。石花膏、阿达子和仙草比较清爽。想吃热甜汤可以问<strong>古早味胖姐连子圆</strong>当天有什么。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6ae2f81900000000200053be?xsec_token=ABrD1shKJGfmcdziTa_hpxcNsZqvbAkkbCMBkIP6xzLmQ=&amp;xsec_source=pc_feed">两家四果汤对比</a><a href="https://www.xiaohongshu.com/explore/69b2d9dd000000000601f34e?xsec_token=ABe_DGxBx7tpzpuZF7qsUm9TZWy4dtfpeZWuuSkjdJFeY=&amp;xsec_source=pc_feed">连子圆与甜品</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="food-group" id="food-meals" aria-labelledby="food-meals-heading">
+        <h3 id="food-meals-heading">正餐与自驾沿途</h3>
+        <div class="food-grid">
+          <article class="day-card food-card" id="food-paodang">
+            <h4>闽南大排档</h4>
+            <p><strong>老炮楼大排档（官园大庙店）</strong>适合回市区时聚餐。三四人可点油酥鸡、油淋三脆、白蛤豆腐汤和青菜。油淋三脆含内脏，不吃就换一道小炒。饭点容易排队。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/69eef14e000000001f0011bf?xsec_token=ABMpB6DN46Ywm5a_Oqx5CRqYDmhulfepN2ETeUTFE9Jng=&amp;xsec_source=pc_feed">老炮楼实际点单</a><a href="https://tw.trip.com/restaurant/china/zhangzhou/detail/restaurant-127755215/">官园大庙店</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-seafood-city">
+            <h4>市区海鲜与炖罐</h4>
+            <p><strong>蚝伯·新派海鲜</strong>可点海鲜粥，问当天有没有膏蟹和蒜蓉带子。想吃轻一点可选<strong>顺和隆炖品</strong>，点一份汤罐配米饭或卤味，一个人也好点。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6a645aff000000001101ee02?xsec_token=ABY9-vylB7EHKrkHryhaj4vWNAbhbPZ31bAdeO62BX050=&amp;xsec_source=pc_feed">蚝伯实吃</a><a href="https://www.xiaohongshu.com/explore/6a92d4a10000000020032976?xsec_token=ABk7Ttw0kPu-3di4stAbfHQjFNSYS4L1OIuvC0givaMKQ=&amp;xsec_source=pc_feed">顺和隆实吃</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-ginger-duck">
+            <h4>姜母鸭</h4>
+            <p>想在古城吃姜母鸭，可先试<strong>食泉姜母鸭</strong>，目前交叉实吃资料较少。<strong>林根花姜母鸭</strong>有食客喜欢姜香，也有人觉得鸭肉偏柴、可吃的肉少。两人先问能否点小份。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6ae74ea7000000000f025fc9?xsec_token=ABs2OBkNnzQN-bsRtO24eJFTaqmzlrQVzQd8UkUs48xQM=&amp;xsec_source=pc_feed">食泉实吃</a><a href="https://www.xiaohongshu.com/search_result/69f61066000000001a036e29?xsec_token=ABDPLzPPLKOHEsDnyhhy0TDxTztch6QUCrQhkC8BqeqlY=&amp;xsec_source=">林根花份量反馈</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-shima">
+            <h4>石码五香与沙嗲面</h4>
+            <p>五香选<strong>顺德五香卤面</strong>或<strong>新行头五香（公园路店）</strong>，一条现炸五香配小碗卤面。沙嗲面选<strong>大鼎沙嗲面</strong>，汤底偏浓带辣。同一天还要吃海鲜的话，建议分着尝。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/search_result/6a7c80890000000033031eef?xsec_token=ABwXQVPcvV2Pyq8QeI5KzQA5ox56XfeqYP5vfh0Bb3Ve8=&amp;xsec_source=">石码多店实吃</a><a href="https://gs.ctrip.com/html5/you/foods/fooddetail/2660/16405329.html">新行头公园路店</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-haimen">
+            <h4>海门岛海鲜</h4>
+            <p><strong>海门岛七号餐厅</strong>在龙海浮宫镇海平村 7 号。按当天货选清蒸鱼、虾或蟹、紫菜饭和热汤。有人吃到份量很足的套餐，也有人觉得蒸虾偏老。订桌前问菜单、总价、能否换菜、额外海鲜怎么计价。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6aed4ea4000000002a00d019?xsec_token=ABsFNsikMaMo5mA5HRT20G2m60SBJi0SRvDjptaSkQ5Xs=&amp;xsec_source=pc_feed">七号实吃</a><a href="https://www.xiaohongshu.com/search_result/67ce466e000000002903a176?xsec_token=ABneyhXhk5E_yBxDvNSsaWvz01k-xezqkAOqzw_AbNAAo=&amp;xsec_source=">另一份套餐记录</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-chuxi">
+            <h4>初溪客家菜与下洋牛肉</h4>
+            <p>这两站在龙岩永定。初溪晚饭请<strong>余庆楼客栈</strong>提前留饭，可问客家鸡、豆腐和笋。下洋选<strong>林记牛肉丸</strong>点牛肉丸汤配干拌老鼠粄，或去<strong>阿古牛肉丸</strong>吃清汤鲜牛肉和百叶。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/search_result/6936993c000000001e015991?xsec_token=AB_qwtj5piy5-W6-xK5YeJgyjd71rGmEkzfFW6L3wSRi4=&amp;xsec_source=">余庆楼吃住记录</a><a href="https://www.xiaohongshu.com/search_result/6a8a70a70000000018018ba2?xsec_token=ABxopCWuZ4Y5tleE3VMSJ0Tcx6TUsNtxuvPT1GNPGsATQ=&amp;xsec_source=">下洋两家对比</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="food-group" id="food-counties" aria-labelledby="food-counties-heading">
+        <h3 id="food-counties-heading">县域特色</h3>
+        <p class="food-note">以后扩展路线时再安排。漳浦填鸭在漳州市区也有店。</p>
+        <div class="food-grid">
+          <article class="day-card food-card" id="food-zhangpu">
+            <h4>漳浦石榴填鸭</h4>
+            <p>去漳浦可找<strong>阿军填鸭</strong>，留在漳州市区选<strong>鑫长旺·肉圆·石榴填鸭</strong>。两人可以分一份鸭肉，再加小份鸭肝。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6a7d5ecf000000003301afa6?xsec_token=ABD0hREX67LQH1JHNneH8qUKK626rUKLRMir0vbMQqNLM=&amp;xsec_source=pc_feed">市区实吃</a><a href="https://zzpd.fjsen.com/2025-05/13/content_31902634.htm">漳浦填鸭资料</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-dongshan">
+            <h4>东山岛小管与鱼丸</h4>
+            <p><strong>阳掌门·闽南小馆</strong>可点油焗小管或砂锅鱼头煲。想简单吃一顿，可在<strong>陈叔家的·东山小吃（铜陵店）</strong>点马鲛鱼丸配紫菜炒饭。</p>
+            <p class="refs"><a href="https://www.xiaohongshu.com/explore/6adb23ed000000003103529c?xsec_token=AB_7iexpBZBX8B_2bI685FFNHMnMPjV7r0pPOn2VBkvLg=&amp;xsec_source=pc_feed">东山油焗小管实吃</a><a href="https://you.ctrip.com/food/0/18178785.html">陈叔家菜单</a></p>
+          </article>
+
+          <article class="day-card food-card" id="food-zhaoan">
+            <h4>诏安猫仔粥</h4>
+            <p><strong>保钦猫仔粥店</strong>在南诏镇文峰西路 190 号。熟米饭和鲜料现煮的清汤粥，选鱼片、虾、鱿鱼，晚饭或宵夜都合适。</p>
+            <p class="refs"><a href="https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/mcpx/202209/t20220912_5990794.htm">猫仔粥菜品资料</a><a href="https://gs.ctrip.com/html5/you/foods/fooddetail/2676/19847660.html">保钦门店</a></p>
+          </article>
+        </div>
+      </section>
+      <p class="food-note">美食专项共复核 156 篇不重复的国内版小红书正文，其中本轮纳入 144 篇，另补入此前已读的 12 篇餐馆笔记。这里的点单建议来自食客体验和菜单资料，门店营业与当日供应请出发前核对。</p>
     </section>
 
     <details class="day-card planning">
