@@ -163,6 +163,14 @@
     .planning ul { list-style: none; padding: 0; margin: 10px 0 0; }
     .planning label { display: flex; align-items: baseline; gap: 10px; padding: 7px 0; cursor: pointer; }
     .planning input { flex: none; width: 17px; height: 17px; margin: 0; accent-color: var(--teal); }
+    .packing-guide { margin-top: 32px; scroll-margin-top: 18px; }
+    .packing-guide > p { margin: 8px 0 12px; }
+    .packing-guide .food-grid .planning { margin-top: 0; }
+    .packing-guide .planning label { min-height: 44px; align-items: flex-start; }
+    .packing-guide .planning input { margin-top: .27em; }
+    .packing-guide .packing-weather { margin: 0 0 12px; }
+    .packing-weather li + li { margin-top: 7px; }
+    .packing-guide .packing-repack { margin-top: 12px; }
     #itinerary-heading { margin-bottom: 14px; }
 
     @media (max-width: 620px) {
@@ -194,6 +202,7 @@
         <a href="../../#investigation">首页目录</a>
         <a href="../">福建高铁旅行指南</a>
         <a href="#food-guide">美食与店铺</a>
+        <a href="#packing-list">行李清单</a>
       </nav>
       <p class="travel-dates">五天四晚 · 漳州站取车 · 厦门还车</p>
       <h1>漳州自驾旅行指南</h1>
@@ -843,6 +852,76 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <section class="packing-guide" id="packing-list" aria-labelledby="packing-heading">
+      <h2 id="packing-heading">行李清单</h2>
+      <p>五天四晚。穿搭用现有短袖打底，带一件抓绒或厚卫衣、一件冲锋衣和一件羽绒服。外套和衣服数量包含出发时穿在身上的，勾选进度会保存在当前浏览器。</p>
+      <details class="day-card planning packing-weather">
+        <summary>每天怎么穿 · 12 月 23 日查到的预报</summary>
+        <ul>
+          <li><strong>周四 12/24 · 北京 → 漳州</strong>　北京约 −6 至 0°C，漳州约 16–24°C。北京穿短袖、抓绒和羽绒服，下身加秋裤。到漳州后按温度减层。 <a href="https://www.weather.com.cn/weather/101010100.shtml">北京预报</a> · <a href="https://www.weather.com.cn/weather/101230601.shtml">漳州预报</a></li>
+          <li><strong>周五 12/25 · 埭美、海门岛</strong>　龙海白天约 20°C，有小雨、风偏大。短袖外搭冲锋衣，抓绒和备用干袜放车里。 <a href="https://www.weather.com.cn/weather/101230605.shtml">龙海预报</a></li>
+          <li><strong>周六至周日早上 · 云水谣、福谦楼1906</strong>　参考南靖县预报，约 3–16°C。白天短袖加抓绒，起风加冲锋衣。晚上出门和周日早上去怀远楼时穿羽绒服，怕冷加秋裤。 <a href="https://www.weather.com.cn/weather/101230603.shtml">南靖预报</a></li>
+          <li><strong>周日下午到周一 · 厦门 → 北京</strong>　厦门周日约 6–12°C，周一约 6–15°C，周一有小雨预报。白天穿短袖、抓绒和冲锋衣，海边入夜可换羽绒服。周一把羽绒服放手边，方便落地北京时穿。 <a href="https://www.weather.com.cn/weather/101230201.shtml">厦门预报</a></li>
+        </ul>
+      </details>
+      <div class="food-grid">
+        <section class="day-card planning" aria-labelledby="packing-clothes">
+          <h3 id="packing-clothes">衣物与鞋</h3>
+          <ul>
+            <li><label><input type="checkbox" data-prep="pack-tshirts"><span><strong>短袖 4 件</strong>，穿 1 件、装 3 件。有快干的可以带一件。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-fleece"><span>抓绒或厚卫衣 1 件，优先带方便穿脱的拉链抓绒。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-shell"><span>冲锋衣 1 件，海门岛挡风挡雨。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-down"><span>羽绒服 1 件，选在北京零度左右出门穿得够暖的那件。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-trousers"><span>长裤 2 条，一条耐走、一条备用。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-thermals"><span>秋裤 1 条，北京早晚和云水谣夜间穿。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-underwear"><span>内裤 5 条，贴身内衣按平时用量。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-socks"><span>袜子 5 双，其中 2 双厚袜，再从这 5 双里拿 1 双放随身包备用。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-sleepwear"><span>睡衣和睡裤 1 套。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-shoes"><span>防滑运动鞋 1 双，主鞋容易湿的话再带一双轻便鞋。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-scarf"><span>围脖或围巾 1 条。</span></label></li>
+          </ul>
+        </section>
+        <section class="day-card planning" aria-labelledby="packing-handbag">
+          <h3 id="packing-handbag">随身包</h3>
+          <ul>
+            <li><label><input type="checkbox" data-prep="pack-id"><span>身份证。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-license"><span>驾驶证原件。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-phone-cash"><span>手机、少量现金。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-bookings"><span>保存往返机票、厦门北到漳州的动车票、住宿和租车订单。单独存好厦门还车网点与停车入口、福谦楼进景区的停车定位。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-charge"><span>充电头、充电线、耳机。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-powerbank"><span>充电宝放随身包。选 3C 标识清楚、未被召回、额定能量不超过 100 Wh 的。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-rain"><span>折叠伞、纸巾、湿巾、口罩。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-water"><span>润唇膏、小保温杯。</span></label></li>
+          </ul>
+          <p class="refs"><a href="https://www.caac.gov.cn/XWZX/MHYW/202506/t20250626_227805.html">民航局充电宝安检要求</a><a href="https://www.caac.gov.cn/INDEX/HLFW/HKLXCS/202303/t20230316_217597.html">锂电池携带规定</a></p>
+        </section>
+        <section class="day-card planning" aria-labelledby="packing-toiletries">
+          <h3 id="packing-toiletries">洗漱与选带</h3>
+          <ul>
+            <li><label><input type="checkbox" data-prep="pack-toothbrush"><span>牙刷、牙膏、刮胡刀。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-skincare"><span>小瓶护肤品、防晒，毛巾和拖鞋按个人习惯带。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-earplugs"><span>耳塞、眼罩。住福谦楼时，浅睡可以带上耳塞。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-optional"><span>选带相机、墨镜、太阳帽、颈枕、自拍杆。iPad、电子书和纸质书选一样，有明确拍摄计划再带无人机。</span></label></li>
+          </ul>
+        </section>
+        <section class="day-card planning" aria-labelledby="packing-medicine">
+          <h3 id="packing-medicine">药品</h3>
+          <ul>
+            <li><label><input type="checkbox" data-prep="pack-bandages"><span>创可贴。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-asthma"><span>哮喘药，放随身包。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-diarrhea"><span>拉肚子药。</span></label></li>
+            <li><label><input type="checkbox" data-prep="pack-cold-fever"><span>发烧感冒药。</span></label></li>
+          </ul>
+        </section>
+      </div>
+      <section class="day-card planning packing-repack" aria-labelledby="packing-overnight">
+        <h3 id="packing-overnight">周六福谦楼过夜包</h3>
+        <ul>
+          <li><label><input type="checkbox" data-prep="pack-overnight"><span>从行李里分出干短袖、内衣袜子、睡衣、洗漱包、耳塞和充电线，装成一个小包。到了民宿，可先拎小包去寄存。</span></label></li>
+        </ul>
+      </section>
     </section>
 
     <section class="food-guide" id="food-guide" aria-labelledby="food-guide-heading">
