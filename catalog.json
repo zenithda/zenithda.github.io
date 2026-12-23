@@ -1,12 +1,26 @@
 {
   "title": "Zenithda · 页面目录",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "investigation",
       "name": "investigation",
       "description": "调研、比较与研究记录",
       "items": [
+        {
+          "id": "xiamen-hotels",
+          "title": "厦门万豪 vs 波特曼七星湾",
+          "description": "成人度假视角：客房、海景、餐饮、服务、安静程度与泳池，基于64篇小红书正文调研，附34篇代表性原帖及官方资料。",
+          "url": "https://zenithda.github.io/xiamen-hotels.html",
+          "date": "2026-12-23",
+          "tags": [
+            "厦门酒店",
+            "度假",
+            "小红书调研"
+          ],
+          "sample_count": 64,
+          "kind": "酒店调研"
+        },
         {
           "id": "zhangzhou-checklist",
           "title": "漳州自驾旅行指南",
