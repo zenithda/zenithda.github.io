@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="漳州与厦门五天四晚路线，漳州站取车，逛古城、埭美、海门岛和云水谣，周日厦门还车住一晚，周一从高崎机场返程。">
+  <meta name="description" content="漳州与厦门五天四晚路线，漳州站取车，逛古城、海门岛、曾氏番仔楼和云水谣，周日厦门还车住一晚，周一从高崎机场返程。">
   <meta name="theme-color" content="#0e4037">
   <title>漳州自驾旅行指南｜五天四晚</title>
   <style>
@@ -172,6 +172,18 @@
     .packing-weather li + li { margin-top: 7px; }
     .packing-guide .packing-repack { margin-top: 12px; }
     #itinerary-heading { margin-bottom: 14px; }
+    #day-2 .day2-stops { list-style: none; padding: 0; margin: 12px 0; }
+    #day-2 .day2-stops li { display: grid; grid-template-columns: 116px minmax(0,1fr); gap: 4px 18px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+    #day-2 .day2-time { font-size: .9rem; font-weight: 750; color: var(--red); font-variant-numeric: tabular-nums; }
+    #day-2 .day2-stops h4 { font-size: 1rem; margin-bottom: 3px; }
+    #day-2 .day2-stops p { font-size: .92rem; }
+    #day-2 .day2-address { color: var(--muted); margin-top: 3px; }
+    #day-2 .day2-links { margin-top: 5px; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .85rem; }
+    #day-2 .day2-links a { min-height: 32px; display: inline-flex; align-items: center; }
+    @media (max-width: 620px) {
+      #day-2 .day2-stops li { grid-template-columns: minmax(0,1fr); gap: 3px; }
+      #day-2 .day2-links a { min-height: 40px; }
+    }
 
     @media (max-width: 620px) {
       .daily, .food-grid { grid-template-columns: 1fr; gap: 12px; }
@@ -206,14 +218,14 @@
       </nav>
       <p class="travel-dates">五天四晚 · 漳州站取车 · 厦门还车</p>
       <h1>漳州自驾旅行指南</h1>
-      <p>先住古城有偶，去埭美与海门岛吃海鲜，再到云水谣住福谦楼1906。周日自驾去厦门还车，住一晚再飞回北京。</p>
+      <p>先住古城有偶，去海门岛吃海鲜、逛曾氏番仔楼和漳州市区，再到云水谣住福谦楼1906。周日自驾去厦门还车，住一晚再飞回北京。</p>
     </div>
   </header>
 
   <main class="container">
     <nav class="day-nav" aria-label="跳到每日行程">
       <a href="#day-1"><span class="day-number">第 1 天</span><span>取车逛古城</span></a>
-      <a href="#day-2"><span class="day-number">第 2 天</span><span>海门岛</span></a>
+      <a href="#day-2"><span class="day-number">第 2 天</span><span>海门岛、番仔楼</span></a>
       <a href="#day-3"><span class="day-number">第 3 天</span><span>住云水谣</span></a>
       <a href="#day-4"><span class="day-number">第 4 天</span><span>厦门还车</span></a>
       <a href="#day-5"><span class="day-number">第 5 天</span><span>厦门半日</span></a>
@@ -224,7 +236,7 @@
       <div class="map-toolbar" id="map-filters" role="group" aria-label="高亮地图上的每日路线" hidden>
         <button type="button" data-map-day="all" aria-pressed="true">全程</button>
         <button type="button" data-map-day="1" aria-pressed="false">第 1 天 · 取车</button>
-        <button type="button" data-map-day="2" aria-pressed="false">第 2 天 · 海门岛</button>
+        <button type="button" data-map-day="2" aria-pressed="false">第 2 天 · 海门岛、番仔楼</button>
         <button type="button" data-map-day="3" aria-pressed="false">第 3 天 · 云水谣</button>
         <button type="button" data-map-day="4" aria-pressed="false">第 4 天 · 厦门还车</button>
         <button type="button" data-map-day="5" aria-pressed="false">第 5 天 · 厦门半日</button>
@@ -606,9 +618,9 @@
 <path class="route-mark transfer" data-days="1" d="M795.1 165.1L771.9 123.8"/>
 <path class="route-mark rail" data-days="1" d="M761.0 120.7L585.6 217.4"/>
 <path class="route-mark road" data-days="1" d="M572.5 216.1L551.4 198.1"/>
-<path class="route-mark road" data-days="2" d="M551.7 197.8Q589.7 248.6 648.6 272.4"/>
-<path class="route-mark road" data-days="2" d="M662.2 273.9Q692.8 278.3 709.0 251.9"/>
-<path class="route-mark road" data-days="2" d="M708.6 246.1Q623.4 243.6 552.9 195.4"/>
+<path class="route-mark road" data-days="2" d="M551.7 197.8Q625 288 709 251.9"/>
+<path class="route-mark road" data-days="2" d="M708.6 246.1Q674 212 638 209"/>
+<path class="route-mark road" data-days="2" d="M625 208Q588 198 552.9 195.4"/>
 <path class="route-mark west" data-days="3" d="M538 190Q410 122 257 101"/>
 <path class="route-mark west" data-days="4" d="M257 101Q563 68 784 211"/>
 <path class="route-mark transfer" data-days="4" d="M794 222Q795 243 780 231"/>
@@ -627,13 +639,14 @@
 <text class="place-label full" x="566.6" y="251.3" text-anchor="end">漳州站 · 取车</text>
 <text class="place-label short" x="566.6" y="251.3" text-anchor="end">漳州站</text>
 </g>
-<g class="map-node" data-days="2"><title>埭美古村</title>
-<circle class="place-dot" cx="654.9" cy="277.3" r="5.5"/>
-<text class="place-label" x="653.9" y="316.3" text-anchor="middle">埭美古村</text>
+<g class="map-node" data-days="2"><title>角美东美 · 曾氏番仔楼（示意）</title>
+<circle class="place-dot" cx="631" cy="208" r="5.5"/>
+<text class="place-label full" x="631" y="188" text-anchor="middle">曾氏番仔楼</text>
+<text class="place-label short" x="631" y="174" text-anchor="middle">番仔楼</text>
 </g>
-<g class="map-node" data-days="2"><title>海门岛 · 七号餐厅</title>
+<g class="map-node" data-days="2"><title>海门岛 · 第一家</title>
 <circle class="place-dot" cx="716.2" cy="248.5" r="5.5"/>
-<text class="place-label full" x="733.2" y="275.5" text-anchor="start">海门岛 · 七号餐厅</text>
+<text class="place-label full" x="733.2" y="275.5" text-anchor="start">海门岛 · 第一家</text>
 <text class="place-label short" x="733.2" y="275.5" text-anchor="start">海门岛</text>
 </g>
 <g class="map-node" data-days="1"><title>厦门北站</title>
@@ -665,7 +678,7 @@
         <li><i class="key sleep" aria-hidden="true"></i>住宿</li>
       </ul>
       <p class="map-status" id="map-status" aria-live="polite">前两晚住漳州古城有偶，第三晚住云水谣福谦楼1906，第四天自驾去厦门还车，第四晚住厦门。</p>
-      <p class="map-note">连线表示停靠顺序。厦门站是岛内还车候选点，实际还车地址看订单，中山路是建议住宿区域。</p>
+      <p class="map-note">连线表示停靠顺序，第二天市区景点在古城附近合并示意，详细顺序见当天行程。厦门站是岛内还车候选点，实际还车地址看订单，中山路是建议住宿区域。</p>
     </section>
 
     <section aria-labelledby="itinerary-heading">
@@ -711,40 +724,38 @@
 
         <article class="day-card" id="day-2" aria-labelledby="title-2">
           <header class="day-header">
-            <span class="day-number">第 2 天</span>
-            <h3 id="title-2">埭美古村、海门岛海鲜</h3>
+            <span class="day-number">第 2 天 · 12/25 周五</span>
+            <h3 id="title-2">海门岛海鲜、番仔楼与漳州江岸</h3>
           </header>
-          <p class="route-line">有偶 → 步行取车 → 埭美古村 → 海门岛七号餐厅 → 海平村 → 古城停车 → 有偶</p>
+          <p class="route-line">有偶 → 海门第一家 → 曾氏番仔楼 → 玉兰公园 → 柑仔市 → 江滨路 → 龙江岁月 → 有偶</p>
+          <p class="food-note">先到最远的海门岛吃海鲜，再经角美返回市区，由白天的古建筑和老街过渡到傍晚江景。以下为建议游玩时段，不是实时导航车程；跨海往返、停车和市区路况请以当天地图为准。</p>
+          <h4>时间安排与景点介绍</h4>
+          <ol class="day2-stops">
+            <li><span class="day2-time">09:30</span><div><h4>有偶出发</h4><p>步行至停车场取车，直接前往海门岛；今天不在途中额外安排景点，把午餐留给海鲜。</p><p class="day2-address">导航：漳州古城有偶，北京路89号</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E6%BC%B3%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%9C%89%E5%81%B6&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://m.ctrip.com/html5/hotel/hoteldetail/124326740.html">资料与详情</a></p></div></li>
+            <li><span class="day2-time">11:00–12:30</span><div><h4>海门第一家 · 海鲜午餐</h4><p>携程参考人均¥231，上午营业时段08:00–15:00。按当天到货选清蒸红虾、鲜鱼、虾菇、梭子蟹；下单前确认斤价、重量和加工费。</p><p class="day2-address">导航：龙海区海门岛码头4号</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E6%B5%B7%E9%97%A8%E7%AC%AC%E4%B8%80%E5%AE%B6+%E6%B5%B7%E9%97%A8%E5%B2%9B&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://gs.ctrip.com/html5/you/foods/fooddetail/334/7756818.html">资料与详情</a></p></div></li>
+            <li><span class="day2-time">13:30–14:15</span><div><h4>曾氏番仔楼</h4><p>角美东美村清末民初华侨宅院，全国重点文物保护单位。前排闽南红砖古厝、中排南洋风格洋楼、后排红砖骑楼，共99间。外部免费参观，仍有居民生活，勿擅入私人空间。白天光线更适合拍建筑细节。</p><p class="day2-address">导航：角美镇东美村墩上社（曾氏番仔楼）</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E4%B8%9C%E7%BE%8E%E6%9B%BE%E6%B0%8F%E7%95%AA%E4%BB%94%E6%A5%BC&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://you.ctrip.com/sight/zhangzhou334/131149042.html">资料与详情</a></p></div></li>
+            <li><span class="day2-time">15:00–15:45</span><div><h4>玉兰公园 · 老糖厂</h4><p>复古假山、亭台、老厂房和宿舍楼，是电视剧《时差一万公里》取景地。2026年6月改造后重新开放，适合散步、拍年代感照片。</p><p class="day2-address">导航：芗城区古塘路与漳华中路交叉口北360米，东南门</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E7%8E%89%E5%85%B0%E5%85%AC%E5%9B%AD+%E4%B8%9C%E5%8D%97%E9%97%A8&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://zzpd.fjsen.com/2026-10/08/content_32264029.htm">资料与详情</a></p></div></li>
+            <li><span class="day2-time">16:00–17:00</span><div><h4>柑仔市 · 新行街</h4><p>逛柑仔市、人市路、新行街，看看传统商铺和老街建筑，感受古城商业街之外的市井生活。可顺路尝小吃。</p><p class="day2-address">导航：芗城区柑仔市、新行街交叉口一带</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E6%9F%91%E4%BB%94%E5%B8%82+%E6%96%B0%E8%A1%8C%E8%A1%97&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://www.fjdaily.com/app/content/2026-07/24/content_4277092.html">资料与详情</a></p></div></li>
+            <li><span class="day2-time">17:15–18:00</span><div><h4>江滨路 · 九龙江</h4><p>按市区江滨路安排（原计划所称滨江路）：在江滨公园沿江散步，看中山桥及滨水景色；天气合适时看日落。</p><p class="day2-address">导航：江滨公园，江滨路厦门路与解放路交叉口</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E6%BC%B3%E5%B7%9E%E6%B1%9F%E6%BB%A8%E5%85%AC%E5%9B%AD&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://you.ctrip.com/sight/zhangzhou334/69238864.html">资料与详情</a></p></div></li>
+            <li><span class="day2-time">18:15–19:45</span><div><h4>龙江岁月 · 夜游晚餐</h4><p>九龙江沿岸的滨江文旅休闲区，逛海峡美食汇、选闽南小吃或正餐、看夜景。餐饮营业时间以当天为准。</p><p class="day2-address">导航：鹭洲路81-3号，龙江岁月海峡美食汇</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E9%BE%99%E6%B1%9F%E5%B2%81%E6%9C%88+%E6%B5%B7%E5%B3%A1%E7%BE%8E%E9%A3%9F%E6%B1%87&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a><a href="https://zhangzhou.bendibao.com/tour/2024914/13868.shtm">资料与详情</a></p></div></li>
+            <li><span class="day2-time">20:00 后</span><div><h4>返回有偶</h4><p>古城停车后步行回酒店，有时间就泡温泉、整理第二天行李。</p><p class="day2-address">导航：芗城区北京路89号</p><p class="day2-links"><a href="https://uri.amap.com/search?keyword=%E6%BC%B3%E5%B7%9E%E5%8F%A4%E5%9F%8E%E6%9C%89%E5%81%B6&amp;city=%E6%BC%B3%E5%B7%9E&amp;callnative=1">高德地图搜索</a></p></div></li>
+          </ol>
           <div class="daily">
             <section>
-              <h4>怎么玩</h4>
-              <ul>
-                <li>上午沿埭美古村河道看成片的闽南红砖古厝，留 60–90 分钟。下雨可换石码骑楼老街，边走边吃五香。</li>
-                <li>中午去海门岛七号餐厅。午饭后到海平村码头附近散步看看出海口，傍晚回古城。</li>
-              </ul>
+              <h4>交通与停车</h4>
+              <ul><li>上午自驾，走厦漳跨海大桥海门岛匝道；留意高速收费与现场指引。午餐后不回古城，直接去曾氏番仔楼。</li><li>进市区后短途自驾或在合适停车点换步行、打车；晚间回古城原停车场。老街窄，避免把车开进小巷。</li><li>有偶无专用车位，停车仍参考第 1 天的北京路露天停车场或西桥小学地下停车场。</li></ul>
             </section>
             <section>
-              <h4>吃什么</h4>
-              <ul>
-                <li><strong>早餐</strong>　古城吃点锅边糊。如果上午改去石码，在<a href="#food-shima">顺德五香卤面或新行头</a>分一条现炸五香，给午饭留胃口。</li>
-                <li><strong>海鲜午餐</strong>　<a href="#food-haimen">海门岛七号餐厅</a>点清蒸当日鲜鱼、海虾或蟹、紫菜饭和一份热汤。多人可以加粉丝蒸虾排，订桌时先问菜单、份量、总价和额外海鲜的计价方式。</li>
-                <li><strong>晚餐</strong>　回漳州吃<a href="#food-douhua">东华豆花粉丝</a>，加卤笋和豆干。营业时间不合适就换丽琴或阿君。</li>
-              </ul>
+              <h4>节奏与用餐</h4>
+              <ul><li>想少赶路，可把玉兰公园或柑仔市缩短至30分钟；江边风大或下雨就减少户外步行。</li><li>海鲜午餐是主餐，下午到柑仔市尝小吃，龙江岁月择店晚饭。<a href="/zhangzhou-food.html">古城美食调研</a>也可作为返程备选。</li></ul>
             </section>
           </div>
-          <div class="parking">
-            <p><strong>导航和停车</strong>埭美搜「埭美古民居群停车场」，收费看现场标牌。七号餐厅在浮宫镇海门岛海平村 7 号，可致电 <a href="tel:+8613646023110">136 4602 3110</a> 问桌位和停车位置。七号客满时，同岛其他店可先比较当天菜单和报价。</p>
-            <p class="refs"><a href="https://www.amap.com/place/B0HAKSGOW8">埭美停车场</a><a href="https://gs.ctrip.com/html5/you/foods/fooddetail/334/18178715.html">七号餐厅地址与停车</a><a href="https://us.trip.com/restaurant/china/zhangzhou/detail/restaurant-16193782/">海门第一家</a></p>
-          </div>
-          <section class="notes" aria-label="第 2 天小红书原帖">
-            <h4>小红书原帖</h4>
+          <section class="notes" aria-label="第 2 天参考资料">
+            <h4>参考资料</h4>
             <ul>
-              <li><a href="https://www.xiaohongshu.com/search_result/6a859a5d00000000280024ab?xsec_token=AB77Fc_EhEN1r20Or5NW2B6-rBNR-zZutGmqhqaOLNmsI=&amp;xsec_source=">埭美古村游记</a><small>河道与红砖古厝</small></li>
-              <li><a href="https://www.xiaohongshu.com/search_result/6898179d0000000023027fe5?xsec_token=AB1R0LsHxibgbCCynccppArTaK7UGlIZkAafAPIBfs3vQ=&amp;xsec_source=">海门岛七号餐厅实吃笔记</a><small>看菜量和点单体验</small></li>
-              <li><a href="https://www.xiaohongshu.com/search_result/6aed4ea4000000002a00d019?xsec_token=ABsFNsikMaMo5mA5HRT20G2m60SBJi0SRvDjptaSkQ5Xs=&amp;xsec_source=">七号近期实吃</a><small>菜量、口味与套餐体验</small></li>
-              <li><a href="https://www.xiaohongshu.com/search_result/64e2e347000000001700d684?xsec_token=ABIhq1A3moBWOGSxrsDvu8bL9vSgjon-YB67rz-WHOz0c=&amp;xsec_source=">七号旧帖负评</a><small>往年套餐选择和口味反馈</small></li>
-              <li><a href="https://www.xiaohongshu.com/search_result/67ad650c0000000029027c59?xsec_token=ABWk5ppsLPjVJE6wz9C60nSdsMixyCRxTDomQvIoNN_-Q=&amp;xsec_source=">海门第一家负评</a><small>同岛另一家店的用餐反馈</small></li>
-              <li><a href="https://www.xiaohongshu.com/explore/690f32dd000000000702278f?xsec_token=AB1vsCOGBoff-uFJYq47NmDmiPHsr_owB1Q549-YFyROE=&amp;xsec_source=pc_feed">石码小吃实吃比较</a><small>雨天替代路线的小吃和价格</small></li>
+              <li><a href="https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202407/t20240708_6480201.htm">福建省政府：海门岛跨海大桥交通</a></li>
+              <li><a href="https://www.amap.com/place/B0FFFNNSMM">高德：玉兰公园东南门</a></li>
+              <li><a href="https://www.xiaohongshu.com/search_result/67ad650c0000000029027c59?xsec_token=ABWk5ppsLPjVJE6wz9C60nSdsMixyCRxTDomQvIoNN_-Q=&amp;xsec_source=">海门第一家既有实吃反馈</a><small>含负面反馈，点单前核对价格与份量</small></li>
             </ul>
           </section>
         </article>
@@ -862,7 +873,7 @@
         <summary>每天怎么穿 · 12 月 23 日查到的预报</summary>
         <ul>
           <li><strong>周四 12/24 · 北京 → 漳州</strong>　北京约 −6 至 0°C，漳州约 16–24°C。北京穿短袖、抓绒和羽绒服，下身加秋裤。到漳州后按温度减层。 <a href="https://www.weather.com.cn/weather/101010100.shtml">北京预报</a> · <a href="https://www.weather.com.cn/weather/101230601.shtml">漳州预报</a></li>
-          <li><strong>周五 12/25 · 埭美、海门岛</strong>　龙海白天约 20°C，有小雨、风偏大。短袖外搭冲锋衣，抓绒和备用干袜放车里。 <a href="https://www.weather.com.cn/weather/101230605.shtml">龙海预报</a></li>
+          <li><strong>周五 12/25 · 海门岛、番仔楼与江滨</strong>　龙海白天约 20°C，有小雨、风偏大。短袖外搭冲锋衣，抓绒和备用干袜放车里。 <a href="https://www.weather.com.cn/weather/101230605.shtml">龙海预报</a></li>
           <li><strong>周六至周日早上 · 云水谣、福谦楼1906</strong>　参考南靖县预报，约 3–16°C。白天短袖加抓绒，起风加冲锋衣。晚上出门和周日早上去怀远楼时穿羽绒服，怕冷加秋裤。 <a href="https://www.weather.com.cn/weather/101230603.shtml">南靖预报</a></li>
           <li><strong>周日下午到周一 · 厦门 → 北京</strong>　厦门周日约 6–12°C，周一约 6–15°C，周一有小雨预报。白天穿短袖、抓绒和冲锋衣，海边入夜可换羽绒服。周一把羽绒服放手边，方便落地北京时穿。 <a href="https://www.weather.com.cn/weather/101230201.shtml">厦门预报</a></li>
         </ul>
@@ -1032,7 +1043,7 @@
 
           <article class="day-card food-card" id="food-haimen">
             <h4>海门岛海鲜</h4>
-            <p><strong>海门岛七号餐厅</strong>在龙海浮宫镇海平村 7 号。按当天货选清蒸鱼、虾或蟹、紫菜饭和热汤。有人吃到份量很足的套餐，也有人觉得蒸虾偏老。订桌前问菜单、总价、能否换菜、额外海鲜怎么计价。</p>
+            <p><strong>12/25 计划：海门第一家</strong>（海门岛码头4号），参考人均231元，按当天到货点鲜鱼、虾蟹并确认价格。<a href="https://gs.ctrip.com/html5/you/foods/fooddetail/334/7756818.html">店铺详情</a>。<strong>备选：海门岛七号餐厅</strong>在龙海浮宫镇海平村 7 号。按当天货选清蒸鱼、虾或蟹、紫菜饭和热汤。有人吃到份量很足的套餐，也有人觉得蒸虾偏老。订桌前问菜单、总价、能否换菜、额外海鲜怎么计价。</p>
             <p class="refs"><a href="https://www.xiaohongshu.com/explore/6aed4ea4000000002a00d019?xsec_token=ABsFNsikMaMo5mA5HRT20G2m60SBJi0SRvDjptaSkQ5Xs=&amp;xsec_source=pc_feed">七号实吃</a><a href="https://www.xiaohongshu.com/search_result/67ce466e000000002903a176?xsec_token=ABneyhXhk5E_yBxDvNSsaWvz01k-xezqkAOqzw_AbNAAo=&amp;xsec_source=">另一份套餐记录</a></p>
           </article>
 
@@ -1098,7 +1109,7 @@
     const dailyStatus = {
       all: status.textContent,
       1: '08:30 大兴 CZ8877 → 厦门高崎 → 厦门北站 → 漳州站取车 → 有偶',
-      2: '有偶 → 埭美古村 → 海门岛七号餐厅 → 有偶',
+      2: '有偶 → 海门第一家 → 曾氏番仔楼 → 玉兰公园 → 柑仔市 → 江滨路 → 龙江岁月 → 有偶',
       3: '漳州古城 → 云水谣 → 福谦楼1906过夜',
       4: '云水谣怀远楼 → 福谦楼退房 → 自驾厦门还车 → 中山路住宿',
       5: '厦门八市、中山路 → 14:30 从酒店出发 → 17:30 高崎 T4 搭 SC2127 → 北京首都'
